@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-11-28T04:44:59.238037+00:00",
+  "generated_at": "2026-11-29T03:46:07.211754+00:00",
   "articles": [
+    {
+      "id": "43106194",
+      "title": "Layers and levels-making sense of a curriculum change process from a middle leader's perspective.",
+      "journal": "Medical teacher",
+      "year": "2026",
+      "doi": "10.1080/0142159X.2026.2763491",
+      "abstract": "INTRODUCTION: Frontline faculty are increasingly tasked with implementing medical curriculum change plans. This study explores the lesser-known experiences of such faculty who led a major curriculum change, serving as middle leaders between senior leadership and colleagues. Their voices could offer new insights into institutional change efforts and our understanding of middle leadership in higher education.\nMETHODS: Grounded in phenomenology, we conducted four focus groups with faculty during the second year of implementing an integrated undergraduate medical curriculum at Stellenbosch University's Faculty of Medicine and Health Sciences, South Africa. Bolman and Deal's change management model served as the theoretical framework for deductive analysis, complemented by inductive coding. The initial template analysis was followed by a secondary thematic analysis.\nRESULTS: Eighteen faculty participated. Participants perceived the curriculum change process as non-linear, dynamic, recursive, and at times disorienting. Three themes captured their sense-making of the experience: Brokering the Change, Organisational Context Matters, and Gains and Losses. As a social construct, change management required participants to continually advocate for and facilitate change, relying on peer collegiality and social relationships to make progress. They had to navigate a complex landscape of institutional, structural, and cultural levels and layers. As clinicians or scientists, they gained valuable experience in educational leadership but often felt unprepared or overwhelmed by the demands of multiple stakeholders.\nDISCUSSION: Curriculum change at health professions education institutions is complex and contextualised. Effective curriculum change requires professional development in educational leadership for middle leaders alongside attention to organisational-level changes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106194/",
+      "source": "PubMed abstract",
+      "updated": "2026-11-29T03:46:07.211518+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": true
+    },
+    {
+      "id": "43104461",
+      "title": "Medical students' experiences of AI-based patient simulations for communication skills training in emotionally challenging consultations.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10933-0",
+      "abstract": "BACKGROUND: Communication skills are central to patient-centred care, but traditional communication training methods are resource-intensive. AI-based simulated patients have emerged as a potential tool for communication skills training, including emotionally challenging consultations. Understanding students' perceptions of these tools is important for evaluating their feasibility and educational value in medical education.\nMETHODS: The present mixed-methods study included 110 students at the medical program in Uppsala, Sweden, who completed a questionnaire containing Likert-scale items and open-ended questions following a text-based exercise involving two AI-simulated patients. The AI-simulated patients presented with alcohol-related health concerns and obesity-related problems and were designed to elicit resistance, ambivalence, and emotional responses. Quantitative data was presented with descriptive statistics and qualitative data were analysed using content analysis.\nRESULTS: Medical students reported high overall satisfaction, perceived helpfulness, and relevance, and the qualitative analysis supported the feasibility of the AI-based simulation. Students described the simulation as acceptable, educational, and as providing a safe environment for practicing communication skills. The feedback from the AI was especially appreciated. The written format was perceived as facilitating reflection, although it also reduced realism. Suggested improvements included a voice-based rather than text-based format, additional scenarios, and more varied and challenging patient presentations.\nCONCLUSION: AI-based simulated patients appear to be a feasible and acceptable tool for communication skills training in medical education, including emotionally challenging consultations. They may provide a scalable and standardized complement to traditional training while supporting personalized learning through feedback. Further development is needed to improve realism and interaction quality.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104461/",
+      "source": "PubMed abstract",
+      "updated": "2026-11-29T03:46:07.211492+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43104441",
+      "title": "Integrating machine-learning-enabled hand tracking and rule-based automated assessment into ICSI simulation training: development and validation of a browser-based platform.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10727-4",
+      "abstract": "BACKGROUND: Intracytoplasmic sperm injection (ICSI) is technically demanding and difficult to practice outside specialist assisted-reproduction laboratories. This study developed a browser-based simulator designed for use with consumer-grade hardware, using machine-learning-enabled hand tracking and predefined rule-based assessment, and evaluated feasibility, preliminary known-groups validity, short-term within-simulator performance change, and usability.\nMETHODS: MediaPipe Hands detected hand landmarks through a standard webcam, while predefined gestures controlled virtual holding and injection instruments. Graphical deformation and aspiration were represented using simplified two-dimensional effects. Five experienced ICSI practitioners and 20 medical students completed five consecutive scored trials under standardized conditions. The primary analysis compared expert and novice Trial 1 scores. Novice repeated scores were analyzed using repeated-measures analysis of variance, and repeated aspiration-completion-threshold status using Cochran's Q. Twenty novices completed the System Usability Scale (SUS) and an exploratory eight-item questionnaire.\nRESULTS: Trial 1 total scores were higher for experts than novices (92.8 ± 1.3 vs. 42.5 ± 2.9; Welch t(14.85) = 58.16, P < 0.001; mean difference 50.3, 95% CI 48.46-52.14). The difference remained after excluding the Safety component (93.0 ± 1.3 vs. 68.0 ± 1.2; P < 0.001). Novice scores increased from 42.5 ± 2.9 to 79.2 ± 4.9 across five trials (Greenhouse-Geisser-corrected F(1.41, 26.85) = 2413.01, P < 0.001). The repeated-trial effect remained significant after excluding Safety (F(2.54, 48.17) = 89.44, P < 0.001). Failure to reach the predefined aspiration-completion threshold decreased from 19/20 (95%) to 0/20 (0%) (Cochran Q(4) = 52.51, P < 0.001). The mean SUS score was 82.5 ± 5.4.\nCONCLUSIONS: The platform distinguished two extreme experience groups and was associated with short-term improvement on repeated simulator trials. These findings constitute preliminary known-groups evidence and within-simulator performance change; they do not establish reliability, retention, transfer to biological ICSI, superiority over conventional training, or a causal effect of automated feedback.\nTRIAL REGISTRATION: Not applicable. This was a validation study of a simulation-training platform and did not involve a clinical intervention, patient recruitment, or therapeutic outcome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104441/",
+      "source": "PubMed abstract",
+      "updated": "2026-11-29T03:46:07.211441+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43097502",
       "title": "Learning in and from high-performing teams: lessons from IGNITE.",
