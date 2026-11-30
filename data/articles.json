@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-11-29T03:46:07.211754+00:00",
+  "generated_at": "2026-11-30T04:16:44.434687+00:00",
   "articles": [
+    {
+      "id": "43107213",
+      "title": "Longitudinal impact of mobile app-enhanced project-based blended learning on self-study behavior among physical therapy students: a mixed methods study.",
+      "journal": "PeerJ",
+      "year": "2026",
+      "doi": "10.7717/peerj.21945",
+      "abstract": "BACKGROUND: Fostering consistent self-study habits is crucial for physical therapy students to master a vast amount of medical terminology. While previous research has demonstrated that the mobile app-enhanced project-based blended learning (mPBBL) model cultivates students' consistent study habits during the intervention, its longitudinal influence on these habits remains unclear. Therefore, this study aimed to investigate the long-term impact of the mPBBL model on the learning behavior of Japanese first-year physical therapy students.\nMATERIALS AND METHODS: A mixed methods approach was used to assess the trajectory of students' learning behaviors. In the quantitative analysis, the completion rates of assignments (CRA), a proxy for daily app usage, were compared across three distinct periods (pre-, during-, and post-intervention). Additionally, a longitudinal cluster analysis was performed to classify students based on their study patterns across these periods. Subsequently, focus group interviews were conducted with four students who maintained their increased app-based engagement after the mPBBL ended to explore the factors they perceived as influencing their behavioral change.\nRESULTS: Quantitative results showed a significant increase in median CRA values during the mPBBL period compared to the pre-intervention period (Z = -4.955, p < 0.001, |r| = 0.838). Although the overall CRA significantly decreased post-intervention (Z = 2.847, p = 0.007, |r| = 0.481), cluster analysis indicated that 34% of students (12 of 35) maintained their increased app-based engagement during the post-mPBBL period. Thematic analysis suggested that social drivers (e.g., peer pressure and praise) and app functions (e.g., reminders) promoted students' engagement in self-study. Compatibility with learning content, a low psychological barrier to usage, a sense of accomplishment, continued peer interaction, and changes in learning strategies were identified as factors that these participants perceived as supporting continued app-based study after the mPBBL ended.\nCONCLUSIONS: The findings of this study offer insights into effective instructional design by identifying factors potentially associated with continued app-based study engagement in physical therapy education.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43107213/",
+      "source": "PubMed abstract",
+      "updated": "2026-11-30T04:16:44.434588+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43106472",
+      "title": "[Simulation and Structured Debriefing to Teach Breaking Bad News in Pediatric Care].",
+      "journal": "La Tunisie medicale",
+      "year": "2026",
+      "doi": "10.62438/tunismed.v104i09.7147",
+      "abstract": "INTRODUCTION: Breaking bad news is an essential medical skill and is particularly challenging in pediatrics. Simulation combined with structured debriefing is an educational strategy for developing communication skills.\nAIM: To describe an educational intervention based on role-play and structured debriefing, and to explore its perceived impact on medical students' communication skills when breaking the news of end-stage chronic kidney disease in pediatric patients.\nMETHODS: A single-center descriptive study was conducted during the 2025-2026 academic year among 42 second-year medical students(DCEM2). Students participated in a structured teaching session comprising a theoretical introduction, role-play simulation, and structured debriefing. Evaluation was based on a satisfaction questionnaire, pre/post-intervention self-assessment, qualitative analysis of students' comments, and a structured observational assessment of the performance of the three students who played the role of the physician, using a 13-domain competency grid scored from 0 to 2.\nRESULTS: All 42 students participated in the entire educational intervention and completed the questionnaires, correspond ..( abstract truncated at 250 words).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106472/",
+      "source": "PubMed abstract",
+      "updated": "2026-11-30T04:16:44.434544+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43106194",
       "title": "Layers and levels-making sense of a curriculum change process from a middle leader's perspective.",
