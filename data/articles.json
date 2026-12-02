@@ -1,6 +1,96 @@
 {
-  "generated_at": "2026-12-01T11:54:10.337075+00:00",
+  "generated_at": "2026-12-02T18:15:54.785759+00:00",
   "articles": [
+    {
+      "id": "43120509",
+      "title": "Short- and long-term educational outcomes of a brief equity-focused curriculum for interdisciplinary staff in an intensive care setting: a mixed-methods evaluation.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10322-7",
+      "abstract": "BACKGROUND: Racism and bias contribute to inequities in pediatric and neonatal care. Although equity-focused education is increasingly promoted and has been associated with improvements in awareness and confidence, few curricula have been systematically evaluated among practicing clinicians, particularly within interdisciplinary clinical teams.\nMETHODS: We developed Improving Care Through Equity, a one-hour interactive equity-focused, anti-bias curriculum required for all patient-facing staff in a level III neonatal intensive care unit. The curriculum addressed the history of race as a social construct, levels of racism, inequities in neonatal outcomes, and upstander strategies. Participants completed surveys before the curriculum, post-curriculum, and three months later to assess learner-reported knowledge, confidence, and comfort addressing bias. Quantitative outcomes were analyzed using Cochran's Q and McNemar's tests with Bonferroni correction with absolute differences in proportions reported alongside 95% CI calculated using the score method for paired proportions. Open-ended responses were thematically analyzed using grounded theory with independent coding and consensus via discussion.\nRESULTS: Among 226 participants, all completed pre-curriculum surveys, 214 completed post-curriculum surveys and 55 completed surveys at all three timepoints. Knowledge of implicit versus explicit bias increased from 60% at baseline to 100% post-curriculum and remained high at follow-up (94.5%). Confidence in having tools to address bias rose from 61.8% to 100% and persisted (96.4%). Comfort using these tools increased from 66.7% to 97%, with sustained gains at follow-up (93.9%). Qualitative themes reflected increased awareness, self-reflection, and appreciation for authentic facilitation, alongside calls for continued dialogue and structural change.\nCONCLUSIONS: A brief, required, equity-focused, anti-bias curriculum was associated with improved and sustained learner-reported knowledge, confidence, and comfort addressing bias. These findings contribute to the medical education literature by demonstrating the feasibility and educational value of integrating equity-focused curricula into required training for practicing clinicians in high-acuity clinical settings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120509/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-02T18:15:54.785246+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43120484",
+      "title": "The normalisation of dysfunction: a multi-site reflexive thematic analysis of interprofessional conflict in Indian public and private hospitals.",
+      "journal": "BMC health services research",
+      "year": "2026",
+      "doi": "10.1186/s12913-026-15532-9",
+      "abstract": "BACKGROUND: Interprofessional conflict among healthcare workers is a recognized contributor to patient safety failures and workforce attrition globally, yet contextually grounded qualitative evidence from the Indian health system remains scarce. This study explored the nature, sources, impacts, and resolution strategies of interprofessional conflict in Indian hospital settings across multiple states and institutional types.\nMETHODS: This study constitutes Phase Two of a programmatic mixed-methods investigation; a preceding quantitative study (Phase One; January to December 2024) established the prevalence and correlates of conflict at these sites. A constructivist reflexive thematic analysis (Braun and Clarke, 2006/2022) was conducted using 19 semi-structured in-depth interviews (IDIs) with healthcare workers recruited via purposive sampling from government teaching hospitals, private tertiary teaching hospitals, private medical college hospitals, and government hospitals in Arunachal Pradesh, Gujarat, Rajasthan, and Telangana between December 2025 and February 2026. Participants included junior resident doctors, senior residents, consultants, professors, staff nurses, and nursing in-charges/superintendents. Thematic saturation was reached at the fifteenth interview. Analysis followed six phases, with independent coding by two analysts and systematic negative case analysis. Reporting adhered to COREQ guidelines.\nRESULTS: Six overarching themes and 20 sub-themes were generated. Communication failure was the most universally endorsed conflict source (100%, n = 19), followed by hierarchical power dynamics (95%, n = 18) and resource constraints (89%, n = 17). All participants reported deterioration of team dynamics; 74% reported adverse effects on patient care. Formal conflict resolution infrastructure was absent across all four states (95%, n = 18). Junior staff disproportionately relied on avoidance as coping mechanism. Gender-based discrimination was a contextually specific sub-theme reported exclusively by female participants (16%, n = 3). Conflict was identified as a catalyst for systemic improvement by 74% of participants.\nCONCLUSIONS: Interprofessional conflict in Indian hospitals appears to be structurally produced and inadequately managed. Participants most consistently identified mandatory curriculum-integrated conflict resolution training and systemic communication infrastructure as priority interventions. These findings provide a qualitative evidence base that may inform curriculum reform under the NMC AETCOM framework and health system strengthening in comparable LMIC settings, though the transferability of specific priorities beyond the four sites studied here should be assessed locally.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120484/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-02T18:15:54.785215+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43120458",
+      "title": "Individual versus group feedback in a peer-led mock OSCE: a randomised pilot study of medical students' confidence, anxiety and perceived feedback quality.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10177-y",
+      "abstract": "BACKGROUND: Objective Structured Clinical Examinations (OSCEs) are a core component of medical education, providing opportunities for both assessment and learning when combined with effective feedback. While feedback is known to support performance and development, there is limited research comparing different feedback formats in peer-led OSCE settings. Therefore, this study aimed to evaluate the impact of individual and group feedback on medical students' confidence, anxiety, and perceived feedback quality.\nMETHODS: A pilot study was conducted among third-year medical students participating in a peer-led mock OSCE. Participants were randomly allocated to receive either individual feedback after each station or group feedback at the end of the OSCE circuit in small groups. Self-reported confidence (5-point Likert scale) and anxiety (10-point visual analogue scale) were measured immediately before the OSCE and immediately after feedback. Perceived feedback quality and evaluation of the OSCE setup were assessed after feedback, both using Likert-scale questionnaires. Quantitative data were summarised using medians and interquartile ranges. Within-group changes in confidence and anxiety scores were assessed using the Wilcoxon signed-rank test, while between-group comparisons were performed using the Mann-Whitney U test. Qualitative data were analysed using thematic analysis.\nRESULTS: Twenty students participated (individual n = 9; group n = 11). Confidence increased and anxiety decreased in both groups. Median confidence increased from 2 to 4 (p = 0.007) in the individual feedback arm and from 3 to 4 (p = 0.009) in the group feedback arm. Median anxiety decreased from 8 to 4 in the individual feedback arm (p = 0.027) and from 7 to 5 in the group feedback arm (p = 0.036). Individual feedback was rated more highly in terms of clarity, specificity, and overall usefulness. Qualitative findings highlighted a preference for personalised feedback, while also recognising the benefits of group discussion.\nCONCLUSIONS: Both feedback formats were likely to be associated with improved confidence and reduced anxiety; however, individual feedback was perceived as higher quality and may better support anxiety reduction. A hybrid approach incorporating elements of both individual and group feedback may optimise the educational value of feedback following an OSCE.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120458/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-02T18:15:54.785185+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43120457",
+      "title": "Medical interns' experiences of conducting quality improvement projects during a family medicine rotation in primary healthcare settings in South Africa: a qualitative study.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10317-4",
+      "abstract": "BACKGROUND: Quality improvement (QI) is increasingly incorporated into medical education and postgraduate training internationally, providing trainees with practical experience in improving healthcare delivery. In South Africa, the Health Professions Council of South Africa requires second-year medical interns to complete a quality improvement project (QIP) during their Family Medicine rotation. However, little is known about interns' experiences of conducting these projects in primary healthcare settings.\nMETHODS: An exploratory qualitative study involved 18 purposively selected participants. We conducted semi-structured interviews lasting 30-45 min virtually via Zoom or Microsoft Teams between November 2024 and August 2025. We audio-recorded and transcribed interviews verbatim until we reached data sufficiency. Thematic analysis was achieved using ATLAS.ti software.\nRESULTS: Participants' mean age was 28.6 years; most were female (88.9%, n = 16), and 83.3% (n = 15) had undergraduate training in South Africa. Five themes emerged: the first four highlighted strengths, and the fifth addressed challenges in QIP implementation. Strengths included involvement in team-based collaboration, enhanced patient engagement, a supportive learning environment and strengthened data literacy. Challenges included inadequate knowledge and competing clinical demands.\nCONCLUSION: Participation in QIPs gave interns opportunities to develop teamwork, communication, and data literacy skills while engaging in quality improvement in clinical practice. Structured training, protected time, mentorship and supportive supervision may strengthen interns' engagement with QIPs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120457/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-02T18:15:54.785152+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43116848",
+      "title": "Lessons learned from real-world implementation of entrustable professional activities in an internal medicine residency programme.",
+      "journal": "Annals of the Academy of Medicine, Singapore",
+      "year": "2026",
+      "doi": "10.47102/annals-acadmedsg.2026228",
+      "abstract": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116848/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-02T18:15:54.785092+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43114419",
       "title": "Medical students' perceptions of lifestyle medicine in the UAE: a qualitative study.",
