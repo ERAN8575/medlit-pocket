@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-03T22:08:26.158870+00:00",
+  "generated_at": "2026-12-04T11:33:22.972516+00:00",
   "articles": [
+    {
+      "id": "43133429",
+      "title": "Building intercultural competency: student perceptions of diversity education within an undergraduate medical curriculum.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10360-1",
+      "abstract": "BACKGROUND: Providing interculturally competent care is essential for clinicians. Intercultural competency (ICC) focuses on having the ability to navigate and adapt care to each individual and being aware of one's own assumptions rather than just having the knowledge of specific cultures [1-4]. ICC encourages reflection and constant dynamic learning to collaborate and communicate with patients. The General Medical Council (GMC) states that medical schools 'should provide students with an understanding of how to provide effective treatment to a diverse, twenty-first century population [5]. Currently at Imperial College School of Medicine (ICSM), teaching focused on ICC is delivered from the first year using various teaching strategies such as tutorials and guided online learning sessions. Our aim is to understand early undergraduate students' perceptions of their learning of interculturally competent care.\nMETHODS: This qualitative study utilised semi-structured focus group discussions with Year 1 and 2 medical students from ICSM. A total of 13 students took part. The questions focused on students' perceptions of the content of teaching, preferred teaching methods, and students' motivation for developing ICC. The transcribed anonymised focus group discussions then underwent thematic analysis.\nRESULTS: Analysis revealed two key themes in teaching ICC: the teaching content and making teaching authentic. Students recognised that they have learned about the needs of patients from diverse backgrounds in topics such as dermatology and LGBTQ + healthcare. However, if epidemiological data is used, it must be contextualised to avoid generalisation. The learning methods preferred include small group teaching and hearing patient voices throughout teaching. Clinical placements were noted to be the setting in which students learned most about the impact of interculturally competent care. Students would also appreciate teaching on understanding unconscious biases and advocating for patients in their position. The motivation for developing ICC stems from its relevance to clinical practice, through examples and the potential for assessment on the subject.\nCONCLUSION: Overall, students felt that ICC teaching should be embedded throughout the core curriculum and that the clinical relevance should be highlighted. Additionally, current learning and assessment material should be reviewed, and ICC teaching should be facilitated by specifically trained tutors. This study reinforces the importance of introducing ICC teaching early in medical training and provides suggestions for improvement to further refine ICC-focused learning resources for undergraduate students.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133429/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-04T11:33:22.972181+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43133336",
+      "title": "Healthcare professions students' experiences of international clinical placement: a qualitative study.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10379-4",
+      "abstract": "BACKGROUND: International clinical placements are increasingly incorporated into undergraduate health professions curricula as a strategy to develop cultural competence and global perspectives. However, existing evidence is concentrated in nursing and in Western sending countries, and cross-disciplinary evidence on how students experience these placements remains limited, particularly from East Asian sending countries. This study aimed to explore the experiences of South Korean undergraduate nursing, physiotherapy, and dental hygiene students who participated in international clinical placements in English-speaking, high-income countries.\nMETHODS: A qualitative descriptive design was used. Twenty undergraduate students from nursing (n = 10), physiotherapy (n = 6), and dental hygiene (n = 4) at one private South Korean university participated in four online focus group interviews, and transcripts were analysed using conventional content analysis.\nRESULTS: Three themes were identified across all three disciplines: (1) navigating cultural and linguistic challenges, (2) reconceptualising patient-centred care, and (3) developing professional competence and identity. Although all disciplines shared a common adaptive trajectory from initial disorientation to active engagement, discipline-specific manifestations were evident: nursing students' challenges and growth centred on patient communication and holistic care, physiotherapy students' on procedural instruction and patient participation in rehabilitation, and dental hygiene students' on chairside reassurance and preventive education.\nCONCLUSIONS: International clinical placements operated as cross-disciplinary cultural encounters that fostered cultural awareness, critical reflection on healthcare systems, and discipline-specific professional development. Integrating structured international clinical placements into undergraduate curricula, accompanied by linguistic and reflective preparation and discipline-sensitive learning goals, may enhance the preparation of health professions students for practice in diverse and globalised healthcare environments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133336/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-04T11:33:22.972128+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43129464",
       "title": "Virtual reality in communication training: Comparison of two scenarios for delivering bad news from the perspective of medical students and educators in Germany.",
