@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-04T11:33:22.972516+00:00",
+  "generated_at": "2026-12-05T04:25:05.501866+00:00",
   "articles": [
+    {
+      "id": "43138218",
+      "title": "Analysis of a Novel Sedation and Open Airway Management Training Program for Special Operations Medics: A Longitudinal Study of Skill Retention and Operational Readiness.",
+      "journal": "Military medicine",
+      "year": "2026",
+      "doi": "10.1093/milmed/usag552",
+      "abstract": "INTRODUCTION: Battlefield trauma demands action that is clinically indicated, timely, and competently performed, yet many Special Operations Forces (SOF) medics deploy without ever having administered ketamine or managed a sedated airway in a live patient. Tactical Combat Casualty Care guidelines designate ketamine as the frontline analgesic of choice, but simulation alone cannot replicate the physiology of a sedated human. This study evaluates an Oral and Maxillofacial Surgery (OMFS)-based clinical rotation designed to close that gap.\nMATERIALS AND METHODS: We conducted a retrospective review of SOF medics enrolled in the Sedation and Open Airway Management Program at Navy Medicine Readiness and Training Command San Diego (institutional review board NMCSD.2022.0032). The curriculum paired didactic instruction with hands-on participation in live-patient monitoring, sedation support, and open-airway management. Training addressed ketamine at analgesic and procedural-sedation doses in spontaneously breathing patients; induction of general anesthesia and placement of advanced airway adjuncts were neither taught nor assessed. Training logs were analyzed for case volume and procedural exposure. Educational outcomes were measured with a 15-item objective knowledge assessment and an 8-item subjective comfort survey at 5 timepoints, and were analyzed with repeated-measures models and confirmed without distributional assumptions.\nRESULTS: Among 25 participants, medics averaged 3.0 sedations per training day (95% CI, 2.7-3.3), 88% of which involved ketamine, and every trainee performed hands-on airway maneuvers (101 total). Objective knowledge rose from 85.4% at baseline to 97.3% immediately post-training (+11.8 points; 95% CI, 7.6-16.1; P < .001) and remained above baseline at 5-8 months (+6.6 points; 95% CI, 2.7-10.4; P = .002); the 9-12-month comparison did not reach significance in the reduced sample (n = 9; P = .058). Self-reported comfort rose by a comparable margin but had returned to baseline by 5-8 months (+0.03; P = .86), decaying faster than retained knowledge.\nCONCLUSIONS: An OMFS department-based rotation delivers scalable, live-patient training that addresses a documented SOF readiness gap at no additional cost and without disruption to patient care. Objective knowledge endured; self-reported comfort did not. Because comfort measures self-efficacy rather than demonstrated performance, this divergence suggests, but does not establish, that refresher exposure may be warranted before the 5-8-month interval; prospective, performance-based study is needed to define an optimal interval.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138218/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-05T04:25:05.501596+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military",
+        "sim"
+      ],
+      "priority": true
+    },
+    {
+      "id": "43135825",
+      "title": "A qualitative study of validation practices in classroom-based assessment in health professions education: what do faculty members actually do?",
+      "journal": "Canadian medical education journal",
+      "year": "2026",
+      "doi": "10.36834/7e1tgj57",
+      "abstract": "BACKGROUND: Faculty in health professions education (HPE) play a key role in assessing student learning through classroom-based assessments. While researchers have studied admission and licensure assessments, we know little about how classroom assessments are validated. Through validation practices, faculty help ensure that decisions about student learning are well-supported. This study explores how HPE faculty validate classroom-based assessments.\nMETHODS: The authors conducted a qualitative interpretive descriptive study. Twenty faculty members in HPE from four Canadian universities were recruited for individual interviews using quota sampling. Two team members analyzed the qualitative data through inductive thematic analysis and held discussions with the team to reach a consensus.\nRESULTS: Although they do not refer to recommended practices by name, participants used many means to ensure the quality of their classroom-based assessments. When preparing their assessments, they consider elements such as authenticity, content representativity and adequate preparation of students. During assessment, they pay attention to elements such as plagiarism and support. Following the assessment, they make decisions on scoring strategy and process and use assessment data to adjust assessments.\nCONCLUSION: Faculty members in HPE recognize the importance of validation and used multiple strategies to document validity evidence. To better support faculty in their validation practices, it is valuable to understand current approaches and provide adequate resources to build on existing validation practices.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135825/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-05T04:25:05.501563+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43134953",
+      "title": "The introduction of a narrative reflective tool in postgraduate Emergency Medicine training in South Africa.",
+      "journal": "African journal of emergency medicine : Revue africaine de la medecine d'urgence",
+      "year": "2026",
+      "doi": "10.1016/j.afjem.2026.101358",
+      "abstract": "INTRODUCTION: Engaging in critical reflection enhances medical trainees' understanding of complex subjects, fosters a nuanced appreciation of professional ethics, and sharpens diagnostic precision. This process ultimately leads to better patient outcomes and contributes to the development of a robust professional identity. To enhance the postgraduate emergency medicine (EM) curriculum, the College of Emergency Medicine curriculum workgroup proposed the introduction of registrar reflection. This study sought to evaluate the usability and perceived educational value of a digital structured narrative reflection tool developed within a single academic training centre.\nMETHODS: A two-phase prospective mixed-methods study was conducted. Thirteen EM registrars at the University of Pretoria were invited to participate. A quantitative and thematic analysis was conducted on the narrative reflections submitted between 19 September and 31 December 2024. The results of the analysis informed semi-structured focus group discussions with the registrars. The qualitative data gathered were analysed thematically using AtlasTi software.\nRESULTS: Twenty reflections were received from 6 registrars over the 15-week period (1,3 reflections per week). The average word count was 215 words. Five registrars found the structured prompts in the reflection tool useful, while three felt it was too restrictive. All participants reported ease of use of the tool with one specifically voicing appreciation for the voice-to-text function and ability to use it on both laptop and smartphone. When discussing the reasons for the low number of reflections, the tool was not criticised. Instead, time constraints, lack of psychological safety, and uncertainty regarding the assessment and feedback of the narrative reflections emerged as the main themes voiced by the registrars.\nCONCLUSION: The tool was largely regarded as user-friendly, though minor usability improvements were suggested. There was a low uptake of narrative reflection among this group of registrars, which requires attention, support, and change management strategies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134953/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-05T04:25:05.501508+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43133429",
       "title": "Building intercultural competency: student perceptions of diversity education within an undergraduate medical curriculum.",
