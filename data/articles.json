@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-08T08:15:29.897988+00:00",
+  "generated_at": "2026-12-09T07:42:46.977275+00:00",
   "articles": [
+    {
+      "id": "43152083",
+      "title": "Naturopathic Approaches and Training for Utilizing Research and Evidence-Informed Practice Skills (NATURES): A Mixed Methods Study.",
+      "journal": "Integrative medicine (Encinitas, Calif.)",
+      "year": "2026",
+      "doi": "",
+      "abstract": "INTRODUCTION: Evidence-based practice (EBP) combines the best available evidence with clinician expertise and patient preference to improve patient outcomes. While a continuing education EBP course for Canadian Naturopathic Doctors (NDs) recently demonstrated high feasibility, acceptability, and measurable gains in EBP knowledge and skill, less is known about the readiness and training needs of American NDs. Understanding these views is critical to designing effective educational initiatives that support the integration of EBP into naturopathic practice in the American context.\nMETHODS: This mixed-methods study electronically surveyed American NDs before and after a continuing education EBP workshop. Participants were asked about education topics of interest to inform workshop design. EBP skills, attitudes, and use were assessed using the validated Evidence-Based practice Attitudes and utilization SurvEy (EBASE) questionnaire before and after participation in the workshop. Participants also responded to open-text questions about their understanding of EBP, barriers, and facilitators before the workshop. Satisfaction with the workshop performance was assessed after delivery. Qualitative data were analyzed using thematic analysis.\nRESULTS: The pre-workshop survey was completed by 47 individuals. Participants reported a moderate-to-high use of clinical evidence in their practice, and an average-to-advanced level of EBP skills. They reported EBP educational topics of interest and an accurate understanding of EBP. Predominantly favourable views towards EBP were reported. Attendees at the workshop reported that it was relevant, effective, and impactful.\nCONCLUSION: Despite the limitation of a small sample size, the results suggest that further EBP educational opportunities are of interest to American NDs to support further EBP uptake with the expectation of improving quality of care. Further research, involving a large sample size, is needed.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152083/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-09T07:42:46.977115+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43151313",
+      "title": "Horizons of Continuous Medical Education (CME) in Orthopaedic Education and Training: A Scoping Review.",
+      "journal": "Indian journal of orthopaedics",
+      "year": "2026",
+      "doi": "10.1007/s43465-026-01828-9",
+      "abstract": "INTRODUCTION: Continuous Medical Education (CME) plays a vital role in ensuring that orthopaedic surgeons remain updated with advancements in their field, refine their skills, and contribute to improved patient outcomes. This scoping review examines the role of CMEs in orthopaedic education and training, highlighting their impact on knowledge retention, skill enhancement, and professional development.\nMETHODS: A systematic search was conducted using the PubMed and Scopus databases to identify relevant literature on CME in orthopaedics. Search terms included \"Continued Medical Education,\" \"Orthopaedic Training,\" \"Orthopaedic Education,\" \"Surgical Education,\" and \"Professional Development.\" Boolean operators were used to refine the search. Studies were included if they discussed CME in the context of orthopaedic education and evaluated its effectiveness through various modalities such as workshops, conferences, online learning, and simulation-based training. Non-English articles were excluded. A thematic analysis was performed to extract data on study design, CME interventions, measured outcomes, and key findings.\nRESULTS: The review identified several benefits of CMEs in orthopaedic education and training. CMEs enable surgeons to stay updated with advancements, improve technical skills through hands-on training, and engage in real-time learning via live surgical demonstrations. The transition to online CMEs has expanded accessibility. Additionally, CMEs foster networking opportunities, facilitate professional advancement, and provide a platform for presenting research. They also play a crucial role in regulatory compliance, with mandatory CME credit points required for licensure renewal. Furthermore, CMEs contribute to the dissemination of new technologies and techniques, ensuring collective progress in the field.\nCONCLUSION: CMEs have become indispensable in orthopaedic education, serving as a structured and effective means of lifelong learning. Their evolution has enhanced the dissemination of knowledge, hands-on training, and professional development. Given their impact, continued efforts to refine CME programs, integrate innovative teaching methods, and ensure accessibility will be essential for advancing orthopaedic education and improving patient care outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151313/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-09T07:42:46.977074+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43150186",
+      "title": "Rehearsing for disclosure: Forum Theatre as simulation for preparing medical students for domestic abuse consultations.",
+      "journal": "Advances in simulation (London, England)",
+      "year": "2026",
+      "doi": "10.1186/s41077-026-00486-z",
+      "abstract": "BACKGROUND: Healthcare education must evolve to address complex challenges such as domestic abuse, which requires clinicians to demonstrate relational and communication skills competence. While simulation is well suited to experiential learning, developing learners' interactional abilities, such as adaptability and sensitivity to interpersonal cues, remains challenging. Forum Theatre, a participatory, theatre-based simulation method, emphasises social fidelity and active engagement, enabling learners to rehearse complex interpersonal scenarios. Despite growing interest in Forum Theatre within health professions education, evidence of its application to domestic abuse training remains limited. Given the health impact of domestic abuse and persistent gaps in undergraduate education, this study explores Forum Theatre to support medical students in developing skills to sensitively manage consultations and facilitate disclosure.\nMETHODS: We conducted a longitudinal qualitative study using a phenomenological approach to explore medical students' lived experiences of a forum theatre simulation on domestic abuse. Students were recruited at a UK medical school. The Forum Theatre intervention involved an immersive general practice consultation incorporating observation, facilitated discussion, and participant-led interventions. Data was collected through semi-structured interviews at one month and four to six months post-session. Transcripts were analysed using template analysis. A team-based, iterative approach ensured analytical rigour, supported by reflexive practices throughout the study.\nRESULTS: Seven themes illustrated participants' experiences. Participants described \"forgetting that the [Forum Theatre] was not real,\" with the approach creating a safe space to reflect on domestic abuse and consulting broadly. The forum integrated experiences, enhancing engagement and psychological safety. Participants became \"filled up\" with conceptual understanding that bridged the theory-practice gap, with learning embodied and retained at six-month follow-up, to be drawn upon in practice. Forum Theatre functioned as a platform for change, with participants reporting increased professional responsibility, agency, and capacity to act, extending beyond domestic abuse to contexts of oppression.\nCONCLUSION: This study demonstrates Forum Theatre as a powerful simulation-based approach for preparing medical students for domestic abuse consultations. It creates a psychologically safe, immersive environment that bridges theory and practice, fostering empathy, reflection, and professional identity. Its longitudinal impact shows sustained learning, supporting development of compassionate, confident practitioners able to manage sensitive, relational clinical encounters.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150186/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-09T07:42:46.977026+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43144852",
       "title": "[Effects of a hand function assessment and training system for hand function rehabilitation in burn patients].",
