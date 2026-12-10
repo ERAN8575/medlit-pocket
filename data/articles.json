@@ -1,6 +1,97 @@
 {
-  "generated_at": "2026-12-09T07:42:46.977275+00:00",
+  "generated_at": "2026-12-10T11:18:38.812990+00:00",
   "articles": [
+    {
+      "id": "43161831",
+      "title": "Video-based peer- and instructor-led multisource feedback debriefing in simulation-based resuscitation training: a prospective controlled cohort study.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-11048-2",
+      "abstract": "BACKGROUND: Evidence on how to convey Non-Technical Skills (NTS) in simulation-based resuscitation training is limited. We compared sequenced video-based multisource feedback debriefing with instructor-led debriefing regarding NTS (primary endpoint), Technical Skills (TS) and subjective learning gain in undergraduate Advanced Cardiac Life Support (ACLS) training.\nMETHODS: In this prospective non-randomized cohort study, 169 third-year medical students in mandatory ACLS simulation trainings were allocated by course run to the intervention group (IG, n = 85; video-based debriefing using Videolab®) or the control group (CG, n = 84; instructor-led debriefing). The NTS of the team leader (AS-NTS) and the TS of the team (CPR correct percentage) were rated from corresponding videos. The primary comparison was the between-group difference in change from the first to the fifth scenario.\nRESULTS: Of 190 scenarios, 176 were analysed. NTS and TS improved in both groups. The between-group differences in change favoured the IG but were not statistically significant (NTS dimensions: 0.88 [95% CI - 0.14 to 1.91], 0.59 [ - 0.32 to 1.51] and 0.46 [ - 0.35 to 1.28]; CPR correct percentage: 0.08 [ - 0.07 to 0.23]). Significant within-group improvements occurred only in the IG. Subjective learning gains were higher in the IG for 13 of 14 items; no difference remained significant after correction for multiple testing.\nCONCLUSIONS: Video-based multisource feedback debriefing was feasible in undergraduate ACLS training. The between-group differences consistently, though not significantly, favoured the IG. The approach is a promising complement to instructor-led debriefing and warrants evaluation in adequately powered randomized studies.\nTRIAL REGISTRATION: DRKS-Deutsches Register Klinischer Studien DRKS00041963. Retrospectively registered on October 20th 2026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161831/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-10T11:18:38.812725+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43161664",
+      "title": "What makes remediation matter? A qualitative study of medical students' experiences of a pilot online remediation programme in Chemical Pathology.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10354-z",
+      "abstract": "BACKGROUND: Remediation supports underperforming students whilst protecting academic standards and patient safety. We piloted a formal online remedial programme for underperforming second-year medical students in Chemical Pathology within the Semester 4 Integrated Health Systems curriculum at the University of Cape Town. This paper reports the qualitative findings and uses Vygotskian scaffolding to interpret students' accounts of the programme's educational value and design limitations.\nMETHODS: This qualitative study was nested within a broader pilot evaluation of a short, time-bound online programme delivered via a learning management system. Ten of the twelve eligible students who completed the mandatory remediation programme and qualified for the supplementary examination participated in a post-intervention focus group discussion conducted face-to-face. The discussion was audio-recorded, transcribed and analysed inductively using Braun and Clarke's reflexive thematic analysis. Interpretation drew on Vygotsky's zone of proximal development and scaffolding, which was supported by secondary lenses of self-regulated learning, a zone-based model of remediation and cognitive load theory to selectively explain our findings.\nRESULTS: Four interrelated themes emerged. Firstly, students viewed remediation as a valuable though incomplete scaffold for learning. Secondly, feedback served as a critical mechanism linking participation to learning by clarifying expected levels of detail, completeness, and clinical reasoning. Thirdly, dialogue and interaction facilitated conceptual understanding, and fourthly, students expressed a preference for concise, assessment-aligned, multimodal learning resources. The programme supported students in re-engaging with challenging content and developing more independent reasoning; however, higher-order case-vignette questions remained challenging, particularly when opportunities for feedback and dialogue were limited.\nCONCLUSIONS: Students valued accessible, concise learning resources, but perceived the remediation programme as most valuable when it incorporated timely feedback, meaningful dialogue, and assessment-aligned practice opportunities. Online remediation in Chemical Pathology should therefore be designed as a temporary scaffold that is attentive to cognitive load, supports early self-regulation and develops case-vignette reasoning. Future iterations should incorporate student-generated goals, learning plans, feedback-guided recalibration and longer-term evaluation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161664/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-10T11:18:38.812710+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43157202",
+      "title": "The Patient Experience Curriculum: An In Situ Simulation and Reflection for Health Professions Students in the Emergency Department.",
+      "journal": "MedEdPORTAL : the journal of teaching and learning resources",
+      "year": "2026",
+      "doi": "10.15766/mep_2374-8265.11662",
+      "abstract": "INTRODUCTION: The Patient Experience Curriculum was designed for health professions students rotating in emergency medicine (EM) and included in situ patient experience simulation, written reflection, and group debrief. The curriculum exposed learners to the physical and emotional challenges of being a patient in the emergency department (ED) and was designed to encourage clinical empathy.\nMETHODS: Medical students were assigned the role of either a patient injured in a bicycle accident or a \"family member.\" The simulation occurred within the ED and was facilitated by EM faculty, residents, and nurses. The 3-hour simulation included cervical collar placement, trauma assessment, ED care, pain management, and discharge instructions. At the end of the curriculum, students completed the Jefferson Survey of Empathy (JSE-S), a program evaluation questionnaire, and engaged in group debriefs. We conducted a mixed-methods analysis to demonstrate the curriculum's effectiveness.\nRESULTS: Twenty-six students participated over a 4-month period. After the curriculum, all learners felt better able to identify sources of physical and emotional stress in the ED setting. In the qualitative analysis, learners reported behavioral changes grounded in empathetic practice, including performing small acts of kindness, improving communication, and keeping patients updated. Despite self-reported gains, the JSE-S showed no statistically significant change after the intervention.\nDISCUSSION: This curriculum offered learners emotional and physical experiences through simulation, then provided space for them to reflect and experiment with behavioral change. Our findings suggest that immersive simulation can support the development of clinical empathy and lead to perceived improvements in learner behavior.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157202/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-10T11:18:38.812696+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43155732",
+      "title": "Integrating the history of sex, gender, and sexuality into undergraduate medical education: a mixed-methods pilot study.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10382-9",
+      "abstract": "BACKGROUND: Medical education increasingly addresses sexually and gender diverse (SGD) health, yet curricula often lack historical analysis of how sex, gender, and sexuality were socially constructed-and how medicine helped produce, pathologize, and regulate them. Without this grounding, curricula may reinforce the power structures they seek to dismantle. We developed and evaluated a co-curricular lecture series at Harvard Medical School (HMS) integrating historical scholarship on sex, gender, and sexuality into undergraduate medical education.\nMETHODS: We implemented a voluntary three-session co-curricular lecture series for first-year HMS medical students, with each session delivered by an expert historian or social scientist. The intervention was evaluated using a pre-post mixed-methods design. Three quantitative subscales used 5-point Likert instruments: attitude (22 items; Cronbach's α = 0.91), learning objectives (9 items; α = 0.84), and post-lecture assessment (10 items). Paired-samples t tests assessed pre-to-post change. Semi-structured focus groups were analyzed using inductive thematic analysis.\nRESULTS: Twenty-eight students enrolled (mean age 23.8 years; SD = 1.28). Baseline attitude scores were high (M = 3.98, SD = 0.47), although comfort discussing gender-affirming care was lower (M = 3.26, SD = 0.86). Significant pre-to-post improvements followed Lectures 1 and 2 in both attitude and learning objectives (L1: attitude Mdiff = 0.24, p < .001; objectives Mdiff = 0.38, p < .001; L2: attitude Mdiff = 0.27, p = .033; objectives Mdiff = 0.44, p < .01). Changes were small given high baseline scores, suggesting a potential ceiling effect. Lecture 3 changes were not significant, although the analytic sample was underpowered (n = 5-6). Post-lecture assessment scores were high (M = 4.41, SD = 0.18). Thematic analysis identified four themes: motivation to improve SGD patient care, limited prior historical knowledge, appreciation of history's clinical relevance, and recommendations for mandatory interactive instruction.\nCONCLUSIONS: This pilot demonstrates the feasibility and learner acceptability of historically grounded instruction on sex, gender, and sexuality within undergraduate medical education, with modest self-reported attitudinal and learning-objective gains following two of three sessions. Limitations include self-selection, small sample size, and single-institution implementation. This framework offers a replicable model for incorporating historically grounded approaches into SGD health education.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155732/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-10T11:18:38.812681+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43154992",
+      "title": "Context and educational contributions: Physician assistants in graduate medical education.",
+      "journal": "Medical education",
+      "year": "2026",
+      "doi": "10.1111/medu.70377",
+      "abstract": "INTRODUCTION: Graduate medical education (GME) occurs within complex clinical workplaces where trainees (residents and fellows) learn through patient care with support from supervising physicians. Beyond these supervisors, interprofessional team members contribute to trainees' participation in and learning from workplace experiences. Physician assistants/associates (PAs) may occupy a distinctive interprofessional position because their clinical work aligns with physician practice and the work trainees are learning to perform. While prior research describes PAs' contributions to trainees' workplace learning, less is known about conditions influencing these contributions; this study explores what workplace dynamics shape PAs' opportunities to contribute and how these dynamics influence PAs' educational contributions.\nMETHODS: This constructivist qualitative study included 15 semi-structured interviews with PAs working in GME settings across the United States. Rich pictures were utilised as an elicitation tool. Interviews were informed by Bronfenbrenner's ecological systems framework and workplace learning theories. Data were analysed using reflexive thematic analysis.\nRESULTS: Four themes were constructed capturing workplace dynamics shaping PAs' educational contributions: (1) the vulnerability of educational contributions to PA-attending relationships, with PAs' credibility as educators dependent on familiarity and trust with attendings; (2) the structuring of educational contributions by the architecture of clinical practice, with proximity and shared workflows enabling real-time guidance; (3) the shaping of educational contributions by language use that legitimised or excluded PAs as clinical and educational resources; and (4) the dependence of educational contributions on PAs' self-concept and motivation, including recognition of their educational value and willingness to contribute.\nCONCLUSIONS: PAs' educational contributions to trainees' workplace learning are neither automatic nor stable. PAs can enact workplace guidance and teaching, but their contributions depend on relational trust, contextual architecture and legitimacy-conferring language. These findings highlight how educational capacity in GME can be strengthened by recognising and supporting the broader network of clinicians who shape trainees' workplace learning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154992/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-10T11:18:38.812635+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": true
+    },
     {
       "id": "43152083",
       "title": "Naturopathic Approaches and Training for Utilizing Research and Evidence-Informed Practice Skills (NATURES): A Mixed Methods Study.",
