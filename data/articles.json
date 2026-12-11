@@ -1,6 +1,115 @@
 {
-  "generated_at": "2026-12-10T11:18:38.812990+00:00",
+  "generated_at": "2026-12-11T12:04:10.029123+00:00",
   "articles": [
+    {
+      "id": "43167906",
+      "title": "Brief theory-based versus extensive interactive introduction for simulation training among nursing and medical students: effects on learning conditions and performance.",
+      "journal": "Advances in simulation (London, England)",
+      "year": "2026",
+      "doi": "10.1186/s41077-026-00518-8",
+      "abstract": "BACKGROUND: Simulation-based team training (SBTT) is an effective method for student learning and includes three phases: introduction, simulations, and debriefing. The introduction serves as a preparation for simulations and is important to reduce anxiety and for improving learning conditions. The optimal extent and design of the introduction is yet unknown. The aim of this study was to compare the effects of a brief, theory-based versus a more extensive, interactive introduction to simulation-based team training (SBTT) on students' conditions for learning and team performance outcomes.\nMETHODS: In an outcome-assessor-blinded cluster-randomised intervention study, teams of medical and nursing students were randomised between two groups participating in a SBTT course that included two simulated acute care scenarios. The groups received introductions differing in duration and instructional approach to the SBTT; a brief and theoretically oriented introduction and a more extensive one, including more interaction and demonstration. Markers for learning conditions, i.e., mental strain and cognitive load, were measured by self-assessments. Video-recordings from the scenario training were observed for measuring markers for team performance. Associations between the two groups and the outcomes were studied using linear mixed effect model, ordered and binary logistic regression and the Kaplan-Meier estimator.\nRESULTS: In total, 127 students in 32 teams were enrolled and participated in the intervention study. The students in the brief theory-based introduction group receiving a 30-minute introduction reported higher mental strain in average: 44/100 (SD = 19) after scenario A compared to 33/100 (SD = 19) in the extensive interactive introduction group (90 min) (p = 0.012), and 45/100 (SD = 18) compared to 36/100 (SD = 18) after scenario B (p = 0.043). Differences between the groups were neither found when measuring cognitive load nor when observing performance measures.\nCONCLUSIONS: The findings suggest that the design of introductions to SBTT, including components such as instructional approach, interactivity and duration, influence students' mental strain and may thereby affect conditions for learning in interprofessional student groups. We speculate that this may reflect increased psychological safety and enhanced preparedness in task performance. The pedagogical implications of the results should be weighed against the learning benefits of increasing the number of scenarios, which may be hindered by lengthy introductions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167906/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028556+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43167754",
+      "title": "Environmentally sustainable contraception as a clinical entry point for planetary health education: a mixed-methods evaluation of student experiences in interprofessional teaching sessions.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10449-7",
+      "abstract": "BACKGROUND: Healthcare professionals increasingly face the health consequences of environmental change while simultaneously contributing to environmental harm through healthcare delivery. Despite growing integration of planetary health into health curricula, students consistently report difficulty applying sustainability principles in specific clinical contexts. Environmentally sustainable contraception offers a concrete clinical entry point, given the environmental impact of hormonal contraceptives and the shared responsibility of physicians and midwives in contraceptive counselling. This study aimed to understand how final-year medical and midwifery students engage with an interprofessional teaching session on this topic, and what educational value they perceive in this approach.\nMETHODS: We conducted a cross-sectional mixed-methods evaluation of five two-hour interprofessional sessions at Amsterdam UMC between May 2024 and March 2025, as part of an ongoing programme. Participants were final-year medical students and midwifery students (N = 73). Data collection combined post-session questionnaires with independent non-participant observations. Quantitative data were analysed descriptively; qualitative data were analysed using reflexive thematic analysis.\nRESULTS: The sessions were highly rated for relevance (M = 4.4 on a five-point scale) and overall satisfaction (M = 4.1). Although 79% had received prior sustainability education, the majority (59%) had not previously linked sustainability to contraception. After the sessions, 82% expressed willingness to consider environmental sustainability in future consultations. Qualitative analysis identified three themes: (1) increased awareness and intended clinical integration; (2) need for practical information and professional role reflection; and (3) ethical ambivalence and critical engagement with the session's framing.\nDISCUSSION: Environmentally sustainable contraception is a clinically relevant and practically implementable entry point for planetary health education in an interprofessional setting. While students showed increased awareness and intention to act, translating this into confident clinical action requires concrete environmental data, validated communication tools, and explicit ethical frameworks. This is particularly important to navigate the tension between individual patient interests and broader environmental responsibility that is inherent to sustainable clinical decision-making.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167754/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028531+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43167047",
+      "title": "Force health protection for large-scale combat operations: winning the battle against infectious disease for operational advantage.",
+      "journal": "BMJ military health",
+      "year": "2026",
+      "doi": "10.1136/military-2026-003536",
+      "abstract": "The infection component of disease non-battle injury has been an ever-present threat throughout the history of warfare, often resulting in significant casualties causing individual suffering, degrading combat effectiveness and risking overwhelming military medical services.The unique context of large-scale combat operations (LSCOs) poses significant challenges to the management of infectious diseases and risks degrading combat power to a degree that could compromise the mission. Medical evacuations could transfer infectious diseases and antimicrobial resistance to UK civilian healthcare settings.Evidence from current and past operations indicates that infection risks can be mitigated by improving resilience in five key areas: ensuring immunological protection against vaccine-preventable diseases across the Whole Force; implementing individual and collective force health protection (FHP) training and outbreak control measures; implementing robust active surveillance and infectious disease notification and response systems; creating Rapidly Deployable Outbreak Investigation Teams and instigating infection prevention and control standards for all stages of the civilian-military casualty evacuation pathway.UK Defence should implement a systematic framework of collective FHP measures which will enhance preparedness and mitigate FHP risks during LSCO. This will require multisector UK civilian-military cooperation and continued engagement with NATO partners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167047/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028504+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43165141",
+      "title": "AI Patient and AI Consultant Simulation for Novice History Taking and Clinical Reasoning as Structured Educational Intervention: Mixed Methods Study.",
+      "journal": "JMIR medical education",
+      "year": "2026",
+      "doi": "10.2196/103891",
+      "abstract": "BACKGROUND: Clinical history taking is a foundational skill in medical education. Although standardized patient (SP) teaching provides valuable practice, opportunities for repeated individualized practice are often limited. Large language model (LLM)-based simulations can extend practice opportunities at scale. However, for novice learners, their value depends heavily on deliberate pedagogical design that links information gathering, postencounter reasoning, and criterion-referenced feedback. To date, no prior system appears to have integrated all 3 elements into one continuous activity.\nOBJECTIVE: This study aimed to (1) describe a pedagogically structured 2-stage AI simulation for year 1 medical students, (2) examine preliminary agreement between automated scoring and independent human grading, and (3) characterize learner performance within the simulation. Secondary objectives were to explore performance differences between AI-first and SP-first students, and to describe learners' perceptions of this simulation using pre- and postsimulation surveys.\nMETHODS: A 2-stage AI simulation was implemented alongside SP teaching for year 1 medical students. It comprised a chronic cough history-taking encounter with an AI patient, followed by AI consultant-guided clinical reasoning, and personalized formative feedback. Gemini 2.5 Flash supported real-time interactions, while GPT-5 mini evaluated postsession transcripts. Performance was assessed across communication, history taking, and clinical reasoning using a 100-mark rubric. Human-AI scoring agreement was assessed using intraclass correlation coefficients (ICCs), while student perceptions were explored across self-efficacy, perceived educational value, realism, and usability. Analyses included 125 presurveys, 117 completed interactions, and 47 postsurveys.\nRESULTS: Within the analyzed interactions, human-AI scoring agreement was strong, with ICCs of 0.924 for communication, 0.980 for history taking, 0.873 for clinical reasoning, and 0.984 for the total score. The mean total simulation score was 74.17/100 (SD 10.56). Students performed best in communication (16.44/20, SD 2.60), while recurrent gaps were observed in history taking, particularly in the breadth of questioning across relevant history domains (36.80/50, SD 6.90). In the AI consultant stage, students performed better on diagnosis and differential diagnoses than on presenting a concise clinical summary (20.98/30, SD 3.26). In an exploratory comparison based on self-selected sequencing, SP-first students (n=72) scored higher overall than AI-first students (n=45; 76.6 vs 70.3; t76=-3.078; P=.003; Cohen d=-0.602). Presimulation responses suggested a need for confidence-building support in history taking, alongside positive expectations regarding the AI simulation's usefulness and enjoyment. Postsimulation findings were also positive, particularly regarding feedback and guided reasoning, while highlighting limitations in realism and nonverbal communication.\nCONCLUSIONS: This early implementation and exploratory evaluation suggest that a pedagogically structured AI simulation can provide a feasible adjunct to early clinical skills training. Our findings support positioning AI simulation as a complement to, not a replacement for, SP-based teaching and highlight the AI consultant as a key pedagogical bridge between information gathering and clinical reasoning.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165141/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028480+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43164971",
+      "title": "Experiential Demand in Mixed Reality-Supported Cardiopulmonary Resuscitation Training: Mixed Methods Analysis.",
+      "journal": "JMIR formative research",
+      "year": "2026",
+      "doi": "10.2196/100384",
+      "abstract": "BACKGROUND: Immersive simulation is increasingly used in health professions education, yet broad learner-reported outcomes may not fully capture how hands-on immersive practice is experienced during active task performance.\nOBJECTIVE: This study examined experiential demand and patterns of qualitative emphasis in mixed reality (MR)-supported cardiopulmonary resuscitation (CPR) training and explored whether fine-grained indicators of learner experience might reveal variation not captured by broader posttraining ratings.\nMETHODS: We conducted a pooled mixed methods analysis of randomized course cohorts embedded within a mandatory Basic Life Support course. First-year medical students were allocated to MR-supported or conventional manikin-based hands-on CPR practice. Outcomes included situational motivation, self-efficacy, learning satisfaction and confidence, and perceived workload. Open-ended responses were analyzed using inductive thematic analysis. Quantitative and qualitative findings were integrated during interpretation.\nRESULTS: Of 134 eligible students invited across course cohorts, 117 were included in the pooled quantitative analysis. No statistically significant instructional group differences or group × sex interactions were detected for situational motivation, self-efficacy, or learning satisfaction and confidence. An exploratory group × sex interaction reached statistical significance for perceived workload (F1,98=4.45; P=.04; η2p=0.043), with adjusted means indicating a crossover pattern: the adjusted mean was higher in the MR group among men and slightly lower in the MR group among women. Forty-four comments were included in the qualitative analysis. Exploratory variation between women and men did not emerge as distinct themes but was reflected in differences in emphasis within shared themes. Comments from women referenced guidance, feedback, and confidence-building, whereas comments from men referenced realism, device function, and simulation flow. Comments in the MR group also highlighted usability challenges during compressions.\nCONCLUSIONS: Broad posttraining ratings may not fully capture how MR-supported CPR training is experienced during hands-on performance. The exploratory interaction in perceived workload and qualitative differences in emphasis suggest potential variation in learners' experience of MR-supported CPR training during hands-on performance. These findings support further investigation of experiential demand in larger studies and across additional training contexts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164971/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028446+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43164653",
+      "title": "To Observe or Be Observed: A Qualitative Exploration of Reciprocal Peer Observation for Coaches at a US Medical School.",
+      "journal": "Teaching and learning in medicine",
+      "year": "2026",
+      "doi": "10.1080/10401334.2026.2771321",
+      "abstract": "Reciprocal peer observation (RPO) is a faculty development strategy that emphasizes reflective practice and collaborative learning. Most research has focused on benefits to the person being observed, though recent work suggests the observer role may offer distinct advantages. Clinical coaches provide longitudinal support to health professions learners, often in isolation and with few opportunities for feedback. We explored how coaches experienced the observer and observee roles in a reciprocal peer observation program (R-POP) at a US medical school, using semi-structured interviews and thematic analysis. In this qualitative study, 12 coaches in a longitudinal clinical coaching program completed semi-structured interviews. Taking a constructivist approach, four researchers collaboratively and inductively coded de-identified transcripts and constructed themes once data sufficiency was reached. We constructed four themes. First, coaches described the observer role as intrinsically motivating and professionally enriching. Observing peers facilitated discovery of new teaching strategies and reflection on their own practices without the vulnerability associated with being observed. Second, both observer and observee roles in RPO facilitated reflective practice. Structured elements such as pre-observation goal setting and post-observation debriefs enhanced coaches' ability to critically assess and refine their teaching. Third, being observed elicited strong emotional responses, including anxiety and self-doubt, though these feelings were often followed by validation through peer feedback. Fourth, coaches identified logistical challenges such as scheduling pre- and post- observation meetings and a perceived difference in coaching practices and protected time to perform RPO. This study is among the first to describe specific benefits of the observer role in faculty RPO. Viewed through self-determination theory, observing built competence and autonomy without the evaluative burden, at times offering greater benefit than receiving feedback. Being observed encouraged relatedness, as vulnerability yielded to supportive dialogue and peer community. Despite logistical challenges, RPO builds skill and confidence for educators through role-specific benefits.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164653/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-11T12:04:10.028390+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43161831",
       "title": "Video-based peer- and instructor-led multisource feedback debriefing in simulation-based resuscitation training: a prospective controlled cohort study.",
