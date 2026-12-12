@@ -1,6 +1,60 @@
 {
-  "generated_at": "2026-12-11T12:04:10.029123+00:00",
+  "generated_at": "2026-12-12T12:20:29.951913+00:00",
   "articles": [
+    {
+      "id": "43173065",
+      "title": "Medical student perspectives on factors that impact comfort providing reproductive and sexual healthcare to persons with physical disabilities.",
+      "journal": "Disability and health journal",
+      "year": "2026",
+      "doi": "10.1016/j.dhjo.2026.102219",
+      "abstract": "BACKGROUND: Disparities in reproductive and sexual health are often driven by socially constructed factors including systemic barriers, stigma, and provider discomfort. Although widely acknowledged, factors contributing to provider discomfort are insufficiently understood in the context of disability and reproductive health.\nOBJECTIVE: To inform educational interventions, this qualitative study explored medical students' perspectives on factors that impact comfort providing reproductive and sexual healthcare to persons with disabilities (PWD).\nMETHODS: Twenty fourth-year medical students participated in semi-structured interviews, which used the social model of disability as a framework. Students reflected on two vignettes involving hypothetical PWDs in which physician attitudes, beliefs, and perceptions about disability created barriers to care. Subsequent questions explored how student perceptions and attitudes were shaped by personal experiences, cultural influences, and medical education. Interview transcripts were analyzed using inductive thematic analysis.\nRESULTS: Four main themes emerged regarding medical students' perceptions of discomfort providing reproductive and sexual healthcare to PWD: (1) discomfort rooted in ableism and normative bias, (2) impact of knowledge and training gaps on clinical preparedness, (3) influence of structural constraints on patient care, and (4) physician responsibility in navigating barriers to equitable healthcare.\nCONCLUSIONS: This study highlights the medical student perspective on how ableism, educational limitations, structural constraints, and emerging professional values shape experiences and attitudes of future physicians. Integrating patient-centered care, ethical practice, and effective communication with disability-specific knowledge can equip students to navigate uncertainty, partner with patients to understand their needs and values, and deliver equitable reproductive and sexual healthcare across diverse disability contexts.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173065/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-12T12:20:29.951795+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43171844",
+      "title": "The next evolution in battlefield hemorrhage control: The TALON Protocol (Tactical Arterial Ligation in Operational Necessity) for the prolonged casualty care era.",
+      "journal": "Surgery",
+      "year": "2026",
+      "doi": "10.1016/j.surg.2026.110683",
+      "abstract": "BACKGROUND: The limb tourniquet, adopted through the Tactical Combat Casualty Care framework, was the defining hemorrhage-control advance of the post-9/11 era, but its success depended on rapid evacuation to surgical care. Large-scale combat operations and denied-evacuation environments have removed that assumption. We define the resulting gap between initial hemorrhage control and forward vascular control and propose a doctrinal solution.\nMETHODS: We synthesized the historical record of wartime vascular injury management, contemporary operational data from Ukraine and projected near-peer conflict, and the established physiology of prolonged tourniquet ischemia to derive a forward vascular control framework and define its scope, provider population, training requirements, and decision pathway.\nRESULTS: Evacuation in large-scale combat operations routinely extends to 24-72 hours or longer, far beyond the safe tourniquet window, producing limb loss and continued exsanguination despite appropriate tourniquet placement. We propose the Tactical Arterial Ligation in Operational Necessity protocol, a narrow, protocolized skillset for select extremity vascular injuries taught to forward providers at the level where casualties are held. Its core skill is wound exposure with proximal and distal vascular control; ligation is the default maneuver, with temporary shunting and balloon catheter tamponade as capability-dependent options.\nCONCLUSION: The Tactical Arterial Ligation in Operational Necessity protocol offers a historically grounded, physiologically necessary, and operationally scalable response to a documented survivability gap, structured for implementation within existing Tactical Combat Casualty Care and prolonged field care doctrine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43171844/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-12T12:20:29.951777+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43168896",
+      "title": "Utilization and Perceived Impact of Peer-to-Peer Teaching in Pre-clerkship Medical Students.",
+      "journal": "Journal of medical education and curricular development",
+      "year": "2026",
+      "doi": "10.1177/23821205261489104",
+      "abstract": "Peer-to-peer teaching is widely used in medical education, yet limited research has explored how learners perceive and utilize near-peer tutoring programs, particularly among first-generation medical students. This study evaluated utilization patterns and perceived academic and psychosocial impacts of peer-led Supplemental Instruction (SI) at a community-based medical school. A 14-item anonymous survey was distributed to a pre-clerkship cohort (n=70) following one year of optional SI sessions led by upper-class tutors. Survey items assessed student background, SI utilization, perceived academic barriers, and effects on confidence and performance. Three focus groups were conducted to further explore student experiences. Survey data were analyzed using chi-square and Fisher's exact tests, and qualitative data underwent thematic analysis. Thirty-six students responded (51.4%), with 33 reporting SI utilization. Time management was the most frequently cited academic barrier (63.8%). Independent review of SI materials was nearly universal (96.9%), and many attended live sessions. First-generation medical students rated live SI sessions as significantly more useful than their peers (p=0.015). Focus group findings emphasized individualized learning strategies and highlighted psychosocial benefits of near-peer instruction, including reassurance, efficiency in studying, and increased confidence. These findings suggest that students perceived flexible peer-led learning resources as supportive of both academic and psychosocial needs within this cohort. Near-peer teaching may be particularly valuable for first-generation students through relational mentorship and clarification of difficult concepts. Future research should examine objective academic outcomes and explore how near-peer programs can be optimized to support diverse learners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168896/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-12T12:20:29.951731+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43167906",
       "title": "Brief theory-based versus extensive interactive introduction for simulation training among nursing and medical students: effects on learning conditions and performance.",
