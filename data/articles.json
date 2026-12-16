@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-15T16:50:58.578510+00:00",
+  "generated_at": "2026-12-16T10:12:56.067007+00:00",
   "articles": [
+    {
+      "id": "43192002",
+      "title": "Factors Contributing to Physician Assistant Student Stress and Well-Being: A Qualitative Exploration.",
+      "journal": "The journal of physician assistant education : the official journal of the Physician Assistant Education Association",
+      "year": "2026",
+      "doi": "10.1097/JPA.0000000000000810",
+      "abstract": "INTRODUCTION: Physician assistant students experience significantly higher stress than the general population. Insufficient recovery from stress can lead to diminished well-being and burnout. Literature shows that low levels of well-being and burnout are increasingly common in medical education and negatively affect performance, professionalism, and retention. Although stress, well-being, and burnout have been widely studied quantitatively, qualitative research on physician assistant (PA) students remains limited. This study explores factors influencing PA students' stress and well-being; the study further aims to identify opportunities for programs to support student well-being.\nMETHODS: This study has a phenomenological qualitative design. The participant sample consisted of 17 clinical PA students from three programs. Students participated in semistructured interviews via Zoom. The recordings were transcribed; Dedoose was used for thematic coding and assistance with data analysis.\nRESULTS: Five themes emerged. (1) Culture: A unifying theme identified among or within the other four. (2) Imbalance: Students used this word explicitly or something similar to describe many of their PA school experiences. (3) Lack of Support: Participants reported limited access to support networks or lack of support from those who believe they should be providing it. (4) Mental Health Burden: Participants described challenges with their own mental health or of their peers. (5) Time and Schedule: Students consistently cited scheduling and inflexible time control as a source of stress.\nDISCUSSION: There is an opportunity to improve student well-being by implementing culture-shifting interventions. Ensuring students have a voice and regular policy review can begin to address culture and potentially other key findings.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192002/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-16T10:12:56.066907+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43190245",
       "title": "Regional Anaesthesia in the Field Hospital During Armed Conflict and Disasters: A Practice-Oriented Narrative Review.",
