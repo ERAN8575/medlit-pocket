@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-16T10:12:56.067007+00:00",
+  "generated_at": "2026-12-17T03:17:30.477345+00:00",
   "articles": [
+    {
+      "id": "43195773",
+      "title": "Strength lies with the team: a model of integrating Expeditionary Resuscitative Surgical System teams into a multitiered, mature military-civilian partnership at the Cook County Trauma Unit.",
+      "journal": "Trauma surgery & acute care open",
+      "year": "2026",
+      "doi": "10.1136/tsaco-2026-002411",
+      "abstract": "INTRODUCTION: The US Navy has one military-civilian partnership (MCP) with fully embedded austere surgical teams training and deploying together as a unit. This MCP was developed to improve trauma skill sustainment for austere surgical teams prior to deployment. To date, there is no evidence quantitating the training experience at the team level in MCPs. This is essential in understanding team-based combat casualty care readiness.\nMETHODS: We measured the clinical experience of three, seven-member Expeditionary Resuscitative Surgical System (ERSS) teams embedded at our MCP over 3 years. Clinical experience consisted of trauma resuscitations, bedside invasive procedures, emergent operative procedures, and combat casualty care-relevant cases (CCC-RCs). Our trauma registry was queried for care provided by each ERSS team during 24-hour team call dates from October 2022 to September 2025. Basic descriptive statistics were used.\nRESULTS: ERSS teams at our MCP participated in a total of 1168 trauma activations; 13.2% were category 1, 72.1% blunt, 18.7% penetrating, 9.2% burns and 6.1% presented with a shock index greater than 1. ERSS-1 performed 387 trauma evaluations (10.8 evaluations/call), 158 invasive procedures (procedure density 4.38/call), and 34 emergent trauma operations (operative density 0.94/call; 94.1% CCC-RCs). ERSS-2 performed 376 trauma evaluations (11.4 evaluations/call), 144 invasive procedures (procedure density 4.36/call), and 24 emergent trauma operations (operative density 0.72/call; 95.8% CCC-RCs). ERSS-3 performed 405 trauma evaluations (13.5 evaluations/call), 153 invasive procedures (procedure density 5.10/call), and 22 emergent trauma operations (operative density 0.73/call; 86.4% CCC-RCs).\nCONCLUSION: Based on this initial evaluation, fully embedded austere surgical teams participating in trauma team call gain significant pre-deployment trauma experience. This includes continuity of care of the injured patient from the trauma resuscitation bay to the operating room and postoperative arena. Intangible advantages include pre-deployment team building/development, elimination of just-in-time training and expeditious team deployment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195773/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-17T03:17:30.477240+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military"
+      ],
+      "priority": false
+    },
     {
       "id": "43192002",
       "title": "Factors Contributing to Physician Assistant Student Stress and Well-Being: A Qualitative Exploration.",
