@@ -1,6 +1,61 @@
 {
-  "generated_at": "2026-12-17T03:17:30.477345+00:00",
+  "generated_at": "2026-12-18T02:23:51.366334+00:00",
   "articles": [
+    {
+      "id": "43204773",
+      "title": "Virtual Delivery of the National Student Ophthalmology Conference: Retrospective Mixed Methods Study.",
+      "journal": "JMIR formative research",
+      "year": "2026",
+      "doi": "10.2196/99382",
+      "abstract": "BACKGROUND: Ophthalmology receives varying exposure across different medical schools, which may limit opportunities for medical students to develop specialty knowledge and explore ophthalmology as a career. Student-led conferences may support formal teaching and provide access to career guidance, research, and networking opportunities. Virtual delivery of these conferences may further increase accessibility by reducing financial and geographical barriers to attendance.\nOBJECTIVE: This study aimed to evaluate attendees' experiences of 3 consecutive virtual National Student Ophthalmology Conferences (NSOCs) held between 2022 and 2024, with particular emphasis on educational value, career exposure, engagement, accessibility, and conference delivery.\nMETHODS: A retrospective, observational mixed methods analysis was conducted using anonymized attendee feedback of the NSOC in 2022, 2023, and 2024. The virtual platform Zoom was used in 2022 and 2023, whereas MedAll was used in 2024. Conference attendance was 133, 159, and 248 participants, respectively. Feedback was received from 58 (44%), 103 (65%), and 125 (50%) of attendees, respectively. A standardized questionnaire from Doctors Academy was used in 2022 and 2024, whereas an adapted Google Forms questionnaire was used in 2023. All questionnaires used 5-point Likert-type items, for which responses were analyzed descriptively. Free-text responses were analyzed thematically to identify recurring aspects of the attendee experience.\nRESULTS: The online platform was rated as \"excellent\" or \"good\" by all respondents in 2022 (58/58, 100%) and 2024 (125/125, 100%), compared with 73% (75/103) in 2023. The academic standard of speakers was rated as \"excellent\" or \"good\" by all respondents in both 2022 and 2024. In 2023, 77% (79/103) of respondents agreed that the conference enhanced their insight into ophthalmology, while 73% (75/103) agreed that it increased their interest in the specialty. Of 162 free-text comments, 86 substantive comments were included in the thematic analysis. The 6 themes were identified as follows: educational value, future career support, organization and professionalism, lecture quality and engagement, content breadth and relevance, and virtual format. Educational value was the most frequently identified theme (38 comments), followed by lecture quality and engagement (35 comments) and content breadth and relevance (27 comments).\nCONCLUSIONS: Student-led virtual ophthalmology conferences may provide an accessible platform for undergraduate ophthalmology education, career exploration, and research engagement. Attendee feedback highlighted the importance of good-quality teaching, relevant content, career guidance, effective organization, and opportunities for academic participation. These findings support virtual conferences as a complementary approach to undergraduate ophthalmology education, particularly where exposure to the specialty may be limited. Further research using standardized evaluation measures, comparator groups, and longitudinal follow-up is needed to determine their longer-term educational and career impact. Overall, this paper demonstrates that virtual delivery of ophthalmology education can succeed on a national scale, offering a replicable model for future events to widen access to specialty education.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204773/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-18T02:23:51.366050+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43203040",
+      "title": "Medical students' perceptions of competence development following simulation-based education: a qualitative study.",
+      "journal": "Sao Paulo medical journal = Revista paulista de medicina",
+      "year": "2026",
+      "doi": "10.1590/1516-3180.2026.3697.10082026",
+      "abstract": "BACKGROUND: Competency-based medical education emphasizes the integration of knowledge, technical skills, and professional attitudes required for effective clinical practice. Simulation-based education supports this integration, but most available evidence comes from students already engaged in clinical practice. Thus, little evidence shows how students perceive these components when simulation is introduced early in the curriculum, raising questions about its educational impact and students' readiness to engage with clinical competencies at this stage.\nOBJECTIVE: This study aimed to assess second-year medical students' perceptions of the components of competence developed through simulation and to understand how these components intersect.\nMETHODS: This qualitative study used data collected through a questionnaire administered after a workshop on wound assessment and treatment. Data were processed and analyzed using IRAMUTEQ® software and Reinert's descending hierarchical classification, complemented by correspondence factor analysis and similarity analysis, and interpreted using Bardin's content analysis.\nRESULTS: Forty-eight students participated. Eighty-three text segments were retained (79.05% of the corpus) and grouped into six thematic classes: Teaching Method, Theoretical Knowledge for Practical Execution, Decision Making for Practical Execution, Knowledge Appropriation, Theory Reinforcing Practice through Active Learning, and Mastery of Practical Skill. Similarity analysis revealed two semantic cores, one cognitive and one emotional, linking confidence and preparedness to clinical decision making.\nCONCLUSION: Even at an early stage of training, students perceived simulation as supporting the integration of knowledge, skills, and attitudes and strengthening confidence in clinical decision making.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203040/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-18T02:23:51.366016+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43199990",
+      "title": "Specific resident behaviors perceived to maximize learning during residency: a thematic analysis.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10434-0",
+      "abstract": "BACKGROUND: Pediatric residency facilitates new doctors' development into pediatricians. Multiple educational theories inform what is known about how learning is achieved during residency training, yet specific strategies residents can employ to enhance their learning during residency are less well described. We aimed to explore resident, chief resident, fellow, and attending physician perceptions of resident behaviors that enhance learning during pediatric residency.\nMETHODS: We conducted focus groups with pediatric resident, chief resident, fellow, and attending physicians who supervise residents. We collected and analyzed data using an inductive approach to thematic analysis to identify key themes describing behaviors perceived to maximize a resident's learning.\nRESULTS: Eight residents, 7 chief residents, 9 fellows, and 8 attending physicians participated in 8 focus groups from March 2020 through November 2021. Participants identified an array of behaviors pediatric residents employ that were perceived to enhance learning during clinical and non-clinical experiences. Two themes describe resident behaviors that promote learning through specific interactions with supervising physicians by encouraging the supervisor to [1] teach the resident more and [2] entrust the resident more, thereby allowing the resident to participate in experiences at her learning edge. A third theme describes resident behaviors that facilitate educational interactions with the learning environment. Proposing and questioning were identified as core behaviors and seeking to understand as a core mindset.\nCONCLUSIONS: Physicians of all training levels believe residents can influence their learning during residency by employing specific behaviors, and explicitly naming these behaviors may help residents mitigate some of the challenges they experience when transitioning to graduate medical education training programs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199990/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-18T02:23:51.365957+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43195773",
       "title": "Strength lies with the team: a model of integrating Expeditionary Resuscitative Surgical System teams into a multitiered, mature military-civilian partnership at the Cook County Trauma Unit.",
