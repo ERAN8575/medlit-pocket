@@ -1,6 +1,97 @@
 {
-  "generated_at": "2026-12-18T02:23:51.366334+00:00",
+  "generated_at": "2026-12-19T02:15:44.766659+00:00",
   "articles": [
+    {
+      "id": "43210768",
+      "title": "Exploring medical students' perceptions of the role of artificial intelligence in clinical skills and clinical decision-making: A qualitative study in Iran.",
+      "journal": "PloS one",
+      "year": "2026",
+      "doi": "10.1371/journal.pone.0364392",
+      "abstract": "BACKGROUND: Artificial intelligence (AI) is increasingly influencing medical education and clinical training by shaping how students acquire clinical knowledge, develop skills, and make clinical decisions. However, limited qualitative evidence exists regarding medical students' experiences with AI integration, particularly in developing countries such as Iran. This study explored the role of AI in shaping clinical skills and clinical decision-making among Iranian medical students.\nMETHODS: This qualitative study was conducted from January 31, 2026, to May 15, 2026 using a conventional inductive content analysis approach. Thirty-two medical students from five major medical sciences universities in Iran were recruited through purposive sampling with maximum variation. Participants included pre-clinical students, clinical clerks, and medical interns who had experience using AI technologies in educational or clinical settings. Data were collected through in-depth semi-structured interviews and analyzed using conventional content analysis with MAXQDA 2022 software.\nRESULTS: Eight major themes emerged from the data: AI as a catalyst for clinical knowledge development, enhancement of clinical reasoning skills, AI-assisted clinical decision-making, transformation of clinical skills training, challenges and limitations of AI, ethical and professional concerns, psychological and cognitive impacts, and future integration of AI into medical education. Participants reported that AI improved access to updated information, strengthened diagnostic reasoning, enhanced simulation-based learning, and increased confidence in clinical settings. However, concerns regarding over-reliance on AI, inaccurate outputs, reduced independent thinking, patient privacy, and potential dehumanization of care were also highlighted.\nCONCLUSION: AI has substantial potential to enhance clinical learning and decision-making among medical students; however, its integration into medical education requires balanced and ethical implementation. Educational policies should promote responsible AI use while preserving critical thinking, professional accountability, and human-centered clinical care.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210768/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-19T02:15:44.766022+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43210421",
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "year": "2026",
+      "doi": "10.1002/alz71968_003848",
+      "abstract": "BACKGROUND: Lesbian, gay, bisexual, transgender, and queer (LGBTQ+) older adults experience unique challenges and needs when accessing and utilizing healthcare, especially concerning those living with mild cognitive impairment (MCI) and Alzheimer's disease and related dementias (ADRD). This quality improvement study examines clinical provider and community member perspectives on enhancing healthcare access, utilization, and delivery for LGBTQ+ older adults with MCI and ADRD.\nMETHODS: Between June 2024 and April 2025, we conducted 23 semi-structured interviews with: LGBTQ+ adults aged 60+ who were diagnosed with MCI by a licensed clinician (n = 8); LGBTQ+ adults aged 60+ who self-reported significant cognitive health problems (n = 10); and licensed clinicians who provide care to this population (n = 5). Community members were enrolled in the study if they had a MCI diagnosis from a licensed clinician in the past five years or scored below 19 on the MoCA BLIND English (Version 8.1). All interviews were initially transcribed verbatim utilizing NVivo transcription software, and quality checked for transcription accuracy. Analyses concentrated on improving care experiences for LGBTQ+ older adults living with MCI and ADRD. Data were coded using NVivo qualitative data management software and analyzed using thematic analysis.\nRESULTS: Interviews identify two core requirements for improving care for older LGBTQ+ adults living with MCI and ADRD. First, clinicians and community members both emphasize the need to address structural gaps in medical education and training related to LGBTQ+ populations, particularly LGBTQ+ older adults, transgender populations, and those with cognitive impairment. This recognition underscores the importance of integrating LGBTQ+-specific content into existing MCI, geriatric care, and ADRD training curricula and clinical education protocols. Second, interviewees highlight the distinctive strengths and challenges shaped by common LGBTQ+ lived experiences and relationship structures, noting that these factors can be intentionally leveraged to design care plans and protocols that are more responsive and effective for this population.\nCONCLUSION: We found that clinicians and community members offered actionable recommendations for improving care for LGBTQ+ older adults living with MCI and dementia. Collectively, these insights point to clear pathways for developing more informed, inclusive processes and care protocols tailored to LGBTQ+ older populations, particularly those experiencing cognitive impairment.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210421/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-19T02:15:44.765997+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43207669",
+      "title": "Negotiating academic and professional identity among first-year medical students.",
+      "journal": "Frontiers in medicine",
+      "year": "2026",
+      "doi": "10.3389/fmed.2026.2000254",
+      "abstract": "Professional identity formation during the first year of medical school requires students to navigate tensions between their academic identities and their emerging professional identities. This qualitative study explored how seven first-year medical students experienced and negotiated these tensions while studying basic science and English at a Saudi medical college where English is the medium of instruction. Semi-structured interviews were analyzed using reflexive thematic analysis. Students described feeling caught between being learners-focused on grades and examinations-and future physicians preparing for practice. They reported tension between immediate academic pressure and longer-term professional expectations, and found it difficult to reconcile the demands of coursework with their developing sense of what it means to be a doctor. Language confidence emerged as a distinct site of identity tension: students learning in English as an additional language struggled to express themselves professionally while managing high-stakes assessments, and they interpreted these struggles as evidence that they were not \"real\" medical students. A further dimension concerned mattering and belonging: students questioned whether the institution recognized them as future professionals rather than merely as examination candidates. While negotiating such tensions is a normal feature of early identity formation, the specific tensions students described-feeling reduced to a score and experiencing academic and professional demands as competing-are neither inevitable nor benign, and they point to modifiable features of the learning environment. Understanding how students negotiate academic and professional identity may help educators recognize and normalize the challenges of early medical training, cultivate belonging alongside competence, and design assessment, language, and reflective support that reinforces rather than competes with professional development.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207669/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-19T02:15:44.765943+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43206878",
+      "title": "Faculty members' and final-year students' perspectives on interprofessional collaboration and professional roles: a qualitative study in Türkiye.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10512-3",
+      "abstract": "BACKGROUND: Interprofessional collaboration is important for patient-centred care and health professions education. However, undergraduate students may have limited opportunities to learn about the roles of other health professions and how different professionals work together in healthcare teams. This study explored faculty members' and final-year students' perspectives on interprofessional collaboration, teamwork, and professional roles in health professions education in Türkiye.\nMETHODS: This qualitative descriptive study was conducted at five universities in Ankara, Türkiye. Participants were recruited from medicine, nursing, physiotherapy and rehabilitation, pharmacy, and nutrition and dietetics programmes. Semi-structured individual interviews were conducted with 47 faculty members, and 35 final-year students participated in five profession-specific focus groups. All interviews were audio-recorded, transcribed verbatim, and analysed using qualitative content analysis. Reporting followed the Consolidated Criteria for Reporting Qualitative Research checklist.\nRESULTS: Four themes were identified: collaborative practice as a requirement for patient-centred care; understanding professional roles and boundaries; communication, hierarchy, and prejudice as barriers to teamwork; and educational and institutional contexts for collaboration. Participants considered collaboration necessary for safe, coordinated, and holistic care. They also emphasised the importance of role clarity, mutual respect, communication, faculty role modelling, and institutional support. Although faculty members and students raised many of the same issues, they approached them from different positions. Students focused mainly on learning, participation, communication, and respect, whereas faculty members placed greater emphasis on professional identity, institutional structures, and the practical conditions required for implementation.\nCONCLUSIONS: Faculty members and final-year students viewed collaborative practice and understanding of professional roles as important but insufficiently structured components of health professions education. Curricula should provide early, repeated, and interactive opportunities for students from different professions to learn together. Faculty development and institutional support are also needed to sustain collaborative learning and practice.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206878/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-19T02:15:44.765918+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43206863",
+      "title": "Interactive 360-degree videos for teaching gastrointestinal endoscopy to undergraduate medical students: a randomized-controlled cross-over study.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10392-7",
+      "abstract": "BACKGROUND: Simulation-based training provides a safe and conducive environment for novice learners to progressively develop procedural knowledge. In gastrointestinal (GI) endoscopy, a core component of undergraduate medical education, simulation allows students to observe authentic clinical scenarios, understand procedural workflows, and build foundational competence before entering actual clinical settings. This study aimed to evaluate the impact of interactive simulation-based video training on undergraduate medical students' self-perceived endoscopy-related competence in GI endoscopy. It also aimed to determine the optimal sequence for integrating simulation-based training within the existing curriculum.\nMETHODS: We conducted a prospective 1:1 randomized controlled cross-over study in which students were assigned to undergo simulation training first (SIM-first) or conventional teaching first (CON-first) before crossing over. Both groups received identical didactic teaching and simulation-based teaching but in different sequence. The interactive platform featured a three-dimensional simulation environment using filmed 360 screen-based videos. Guiding questions and narrative explanations were embedded within the videos, and students could time-stamp responses and post questions directly on the platform. Facilitators received real-time notifications to provide timely feedback. Students completed Clinical Competence Questionnaires (CCQ) before and after each teaching activity as a measure of self-perceived endoscopy-related competence. Simulation effectiveness was assessed by the modified simulation effectiveness tool (SET-M). Open response feedback from students were collected.\nRESULTS: Among 68 randomized students, complete data at T2 were obtained from 56 participants (SIM-first: n = 34; CON-first: n = 22). Both groups showed significant improvement in CCQ scores at T2 compared to their pre-class baseline. Teaching sequence was not associated with self-perceived endoscopy-related competence. Compared to CON-first, SIM-first group reported higher pre-briefing sub-category score in SET-M, with similar scores in the sub-categories of learning, confidence and pre-briefing. Students' favorite elements of the program include its simulated clinical exposure, informative contents, and interactive 3D screen-based video platform. Suggested area of improvement include its depth and breadth of contents, preference for earlier exposure to video, and desire for coupling with actual endoscopy suite attachments or hands-on simulation.\nCONCLUSIONS: Integration of simulation-based training with immersive 360-degree screen-based videos improved self-perceived endoscopy-related competence, which was not dependent on the instructional sequence.\nTRIAL REGISTRATION: Retrospectively registered at Clinical Trials.gov (NCT07705815), date of registration: 07 July 2026.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206863/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-19T02:15:44.765867+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43204773",
       "title": "Virtual Delivery of the National Student Ophthalmology Conference: Retrospective Mixed Methods Study.",
