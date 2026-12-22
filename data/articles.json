@@ -1,6 +1,43 @@
 {
-  "generated_at": "2026-12-21T02:12:34.553606+00:00",
+  "generated_at": "2026-12-22T03:56:56.831048+00:00",
   "articles": [
+    {
+      "id": "43222236",
+      "title": "Signature Management and Convergence for Military Personnel in Prolonged Casualty Care Environments.",
+      "journal": "Military medicine",
+      "year": "2026",
+      "doi": "10.1093/milmed/usag549",
+      "abstract": "Military clinicians have traditionally been able to concentrate on optimizing care while relying on others to provide communications, security, concealment, power, logistics, and evacuation. That division of responsibility is increasingly untenable. Routine medical activity generates electromagnetic, thermal, acoustic, visual, cyber, and logistical signatures that may expose patients, providers, treatment sites, and the supported formation to detection and targeting. Medical care therefore creates a recognizable constellation of indicators that must be considered as a Health Service Support survivability competency and ultimately as a patient-safety function. This problem becomes more complex during prolonged casualty care (PCC), where persistence of effort generates recurrent independent signatures that can interweave into a recognizable pattern over time. Compared with the relatively transient signatures associated with Tactical Combat Casualty Care (TCCC), prolonged care may require patients, personnel, medical equipment, communications, electrical power, logistics, resupply, movement, and waste management to remain associated with a geographic area for hours to days. Thermal output, radio frequency emissions, acoustic activity, light, personnel movement, charging and fuel or battery movement, and other signatures may be nonspecific when observed independently; when they recur in the same location and temporal pattern, they may become mutually reinforcing indicators of an occupied medical position. Signature convergence refers to a pattern of observable indicators, including emissions, activity, and unexpected absences, that collectively supports an assessment of a site's presence, location, or function. This commentary examines the need to incorporate signature management into medical planning, training, technology, and innovation while supporting mission accomplishment and preserving essential casualty care. It discusses visual and acoustic concealment, casualty movement, medical emissions control, power and thermal signatures, waste and remains management, communications, cybersecurity, and digital exposure. It also identifies an important research gap: although wireless emissions are detectable, the realistic battlefield detection range, localization accuracy, and operational exploitability of emissions from specific field medical devices have not been adequately characterized. Military medicine should therefore develop and test methods that mitigate or dissipate converging signatures while preserving clinical capability. Future training, planning, procurement, and device design should account for how the cumulative and temporal signatures of approximately 96-hour PCC may affect the survivability of patients, caregivers, treatment sites, and supported formations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222236/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-22T03:56:56.830907+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military"
+      ],
+      "priority": true
+    },
+    {
+      "id": "43218473",
+      "title": "Student and faculty perspectives on community-based education as a potential platform for interprofessional education in Ghana.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10495-1",
+      "abstract": "BACKGROUND: Interprofessional education (IPE) prepares healthcare professionals to work collaboratively in community and clinical settings. Community-based education (CBE) offers students structured opportunities for community-based learning. International evidence suggests that community-based education can foster interprofessional learning, but little is known about how already-established community-based education programmes are experienced as platforms for interprofessional education in health professions education in Ghana. This study explored the perceptions, challenges, and opportunities associated with using two community-based education programmes at the University for Development Studies (UDS) as potential platforms for interprofessional education among health professions students and faculty.\nMETHODS: This qualitative descriptive study was underpinned by an interpretivist paradigm. In-depth, semi-structured interviews were conducted with a purposive quota sample of 20 final-year health professions students and 10 faculty members, drawn from five professions (medicine, nursing, midwifery, nutrition, and pharmacy) at UDS, who had experience of the Third Trimester Field Practical Programme (TTFPP) or the Community-Based Education and Service (COBES) programme. Interviews were conducted by the first author, audio-recorded, and transcribed verbatim. Data were analysed using team-based (codebook) thematic analysis with the aid of NVivo (Version 13), and reporting followed the COREQ guideline.\nRESULTS: Thirty participants took part (10 faculty members and 20 students from medicine, nursing, midwifery, nutrition, and pharmacy). Participants generally described IPE as supporting teamwork, collaboration, and communication in healthcare delivery, and viewed CBE as a valuable forum in which interprofessional learning could occur through authentic community experience. Interprofessional contact within these programmes, however, was largely unplanned and informal rather than deliberately structured. Five themes captured participants' accounts: understanding and value of IPE; understanding and value of CBE; belief in CBE as a platform for IPE; implementation barriers (communication difficulties, organisational and resource constraints, inadequate supervision, professional hierarchy, and lack of planning and scheduling); and improvement strategies and opportunities.\nCONCLUSION: Health professions students and faculty at UDS perceived existing CBE programmes as having potential to support interprofessional education through shared community engagement and experiential learning. Realising this potential is likely to require intentional curricular integration, institutional support, structured supervision, and formalised interprofessional activities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218473/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-22T03:56:56.830856+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43216882",
       "title": "The 3E Framework: Building a Common Language for Medical Planning in Dynamic Situations.",
