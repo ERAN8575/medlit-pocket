@@ -1,6 +1,79 @@
 {
-  "generated_at": "2026-12-22T03:56:56.831048+00:00",
+  "generated_at": "2026-12-23T03:21:29.244144+00:00",
   "articles": [
+    {
+      "id": "43227003",
+      "title": "'They don't grow on trees…' - What teachers seek when involving patients in HPE.",
+      "journal": "Medical teacher",
+      "year": "2026",
+      "doi": "10.1080/0142159X.2026.2775503",
+      "abstract": "INTRODUCTION: Patient involvement in health professions education (HPE) is increasingly promoted and widely described in the literature. However, initiatives often remain isolated, ad hoc, and poorly structured. Although teachers play a key role in recruiting patients, little is known about what characteristics they seek when selecting patients and, consequently, which perspectives are brought into education. The aim of this study was to explore what teachers seek when recruiting patients for patient involvement in HPE.\nMETHODS: We conducted a qualitative study through semi-structured interviews with 20 teachers with experience of patient involvement across eight HPE programmes at one university. The interviews followed an interview guide informed by a literature review and scouting interviews with teachers and programme directors. Data were analysed using reflexive thematic analysis according to Braun & Clarke.\nRESULTS: Teachers sought patients who were physically and mentally ready, communicative and outspoken, relatable to students, representative of a condition, positive and reasonable, and appropriately prepared. The absence of these qualities was, however, not described as grounds for excluding patients.\nDISCUSSION: Teachers' selection preferences regarding patient qualities position them as gatekeepers of patient perspectives in HPE. We suggest that the patient qualities teachers consider valuable when involving patients in education are linked to the perceived purpose of patient involvement. Greater awareness of how selection preferences can shape recruitment practices, and in turn representation, diversity, and emotional dimensions of learning may improve conditions for successful patient involvement in HPE.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227003/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-23T03:21:29.243860+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": true
+    },
+    {
+      "id": "43226774",
+      "title": "Immersive Virtual Reality Simulation for Undergraduate Clinical Skills Training: Controlled Quasi-Experimental Study.",
+      "journal": "JMIR serious games",
+      "year": "2026",
+      "doi": "10.2196/106448",
+      "abstract": "BACKGROUND: Virtual reality (VR) is increasingly used in medical education; however, evidence remains limited regarding its feasible implementation, optimal timing within clinical skills teaching sequences, and relationship with objective procedural performance outcomes.\nOBJECTIVE: This controlled quasi-experimental pilot study evaluated feasibility-related indicators, usability, immersive learner experience, VR session duration, and preliminary procedure-specific Objective Structured Clinical Examination (OSCE) performance outcomes of immersive VR simulation in undergraduate clinical skills training.\nMETHODS: The study involved 111 third- and fourth-year medical students allocated to early-VR (n=37), late-VR (n=34), or control (n=40) groups using stratified systematic sampling. The VR intervention used an immersive headset-based simulation with handheld controllers and included intravenous cannulation for year 3 students and nasogastric tube insertion for year 4 students. Early-VR participants completed VR after didactic teaching and before tutor-led practical teaching; late-VR participants completed VR after both teaching components. The control group received standard teaching without VR. Immersive learner experience was assessed among VR participants using the Immersive Technology Evaluation Measure, including immersion, intrinsic motivation, cognitive load, system usability, and debriefing quality. Objective performance was assessed using procedure-specific OSCE station percentage scores. Analyses used t tests, Mann-Whitney U tests, ANOVA, Kruskal-Wallis testing, and exploratory regression. Statistical significance was defined as P<.05.\nRESULTS: Among VR participants, immersion and intrinsic motivation scores were high, and cognitive load scores were descriptively low to moderate, although the cognitive load domain showed low internal consistency. System usability was higher in the early-VR group than in the late-VR group (mean 77.77, SD 13.20 vs mean 70.66, SD 11.81; mean difference 7.11, 95% CI 1.15 to 13.07; t69=2.38, P=.02; Cohen d=0.57). Debriefing scores were also higher in the early-VR group (median 4.60, IQR 4.40-5.00 vs median 4.40, IQR 3.80-4.60; Mann-Whitney U=384.5, z=2.84, P=.005; r=0.34), although internal consistency was below the prespecified acceptable threshold. VR session duration was shorter in the late-VR group among year 3 students, but the difference was not statistically significant. Overall procedure-specific OSCE scores did not differ significantly between groups using ANOVA (F2,106=1.91, P=.15) or Kruskal-Wallis testing (χ²2=4.98, P=.08). In exploratory regression, among year 3 students, late-VR was associated with higher OSCE scores than early-VR (β=5.40, 95% CI 0.73 to 10.07; P=.02), while control did not differ significantly from early-VR (β=3.63, 95% CI -0.98 to 8.24; P=.12).\nCONCLUSIONS: Immersive VR simulation was acceptable, usable, and successfully delivered as an adjunct to undergraduate clinical skills training. By comparing early versus late VR integration within an existing teaching sequence and combining learner-experience outcomes with procedure-specific OSCE performance, this pilot study provides preliminary evidence on when and how VR may complement clinical skills teaching. It did not establish improved procedural performance or an optimal timing strategy. Future randomized studies should evaluate performance, retention, transfer, and implementation conditions under which VR adds value to standard teaching.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226774/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-23T03:21:29.243844+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43224360",
+      "title": "Quality indicators in medical palliative care education: scoping review with an AI-assisted synthesis.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-11021-z",
+      "abstract": "BACKGROUND: High-quality palliative care education is essential to prepare physicians to meet the complex needs of patients with life-limiting illnesses. However, consensus-based indicators to evaluate the quality of palliative care education are lacking. This scoping review synthesised evidence from evaluated palliative care education interventions to identify potential indicators of quality and propose a set of quality indicators for physician and medical student education.\nMETHODS: Following Arksey and O'Malley's framework, we conducted a scoping review across MEDLINE, CINAHL, and PsycINFO (2014-May 2024). Eligible studies were quasi-experimental or experimental evaluations of palliative or end-of-life care education and training involving physicians or medical students. After selecting eligible studies, artificial intelligence (GPT-4o) was used to support data extraction, followed by human verification and qualitative content analysis based on Mayring's approach. From this analysis, quality indicators to systematically monitor education were identified by the research team.\nRESULTS: Eighty-nine studies met inclusion criteria. Fourteen potential quality indicators were identified and categorised into structural, process, and outcome indicators. Structural indicators included Structured curriculum development, Involvement of local staff and experts, and Organisational support. Process indicators were Flexibility, Group-based peer learning, Experiential learning, Embedded learning, Multi-modal approaches, Reflective practices and feedback, and Assessment. We identified the outcome quality indicators Enhancement of competencies, Learner feedback, Impact on Practice, and Sustainability and long-term impact.\nCONCLUSIONS: Quality indicators for medical palliative care education show some alignment and some potential differences across the levels of training - from undergraduate and postgraduate training to continuing professional development - and alignment with education in other health professions. Future research should assess their relevance and validity for each level of medical training.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224360/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-23T03:21:29.243823+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43223590",
+      "title": "Mapping methodological approaches of Delphi and nominal group technique for professional identity formation research in health professions education: a scoping review protocol.",
+      "journal": "BMJ open",
+      "year": "2026",
+      "doi": "10.1136/bmjopen-2026-124046",
+      "abstract": "INTRODUCTION: Professional identity formation (PIF) encompasses core elements of health professions education, reflecting the process through which students gradually absorb and integrate the values, behavioural standards and obligations that underpin the medical profession. Despite the growing application of structured consensus methodologies-notably the Delphi technique and the nominal group technique (NGT)-in health professions education, their specific use in PIF research remains insufficiently examined. Existing studies demonstrate marked heterogeneity in methodological reporting, consensus definitions and procedural transparency, constraining reproducibility and limiting their value as methodological models for future inquiry. This methodology scoping review maps the application of Delphi and NGT in PIF research within health professions education.\nMETHODS AND ANALYSIS: This methodology scoping review follows the six-step framework formulated by Arksey and O'Malley and adheres to the methodological guidelines proposed by the Joanna Briggs Institute and is being conducted between December 2025 and December 2026. Eligibility criteria are using the Population, Concept, Context framework. A systematic search will be conducted across PubMed, CINAHL and Scopus, supplemented by grey literature screening via Google Scholar, without restrictions on publication year. Study selection will be performed by two independent reviewers using Rayyan, with inter-rater reliability quantified using Cohen's kappa. Data will be charted using a standardised extraction form capturing consensus method type, panel composition, number of rounds and sessions, consensus criteria and thresholds and rationale for method selection. Findings will be synthesised using descriptive statistics, thematic analysis and narrative synthesis.\nETHICS AND DISSEMINATION: Formal ethical clearance is not required as this review synthesises published literature and publicly available sources without collecting primary or identifiable participant data. The findings are expected to provide methodological clarity, identify procedural and reporting gaps and establish actionable recommendations for researchers employing consensus method in PIF research, with broader implications for curriculum development and health professions education. Results will be disseminated through peer-reviewed journal publications and national and international conference presentations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223590/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-23T03:21:29.243789+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43222236",
       "title": "Signature Management and Convergence for Military Personnel in Prolonged Casualty Care Environments.",
