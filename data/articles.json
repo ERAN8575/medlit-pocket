@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-23T03:21:29.244144+00:00",
+  "generated_at": "2026-12-24T03:20:44.250057+00:00",
   "articles": [
+    {
+      "id": "43231229",
+      "title": "Validation of a Ruler-Marking Method for Accurate Field Collection of Whole Blood.",
+      "journal": "Journal of special operations medicine : a peer reviewed journal for SOF medical professionals",
+      "year": "2026",
+      "doi": "10.55460/J.Spec.Oper.Med.2026.KTBF-7T8G",
+      "abstract": "BACKGROUND: Accurate donor-bag filling during emergency donor panel collection is essential to maintain appropriate anticoagulant ratios and to ensure transfusion safety. Current field methods for estimating fill volume are unreliable for kinetic field environments. This phased study previously established a ruler-marking method and identified an optimal ruler length of 6.14 inches for accurate donor-bag marking.\nMETHODS: Thirty-five volunteers with varying medical experience received brief training on the ruler-marking technique and filled modified Fresenius Kabi donor bags, allowing for vertical and horizontal movement of the bags during simulated blood collection to the marked fill line. Filled bags were weighed to assess accuracy of collection to the 450mL +/-10% range.\nRESULTS: Sixty-six percent of participants had no prior emergency donor panel experience. Pre-fill donor bags consistently weighed 88g, rather than the 100g assumed in current guidance. Using the measured bag weight with ruler-marking guidance, the average of the participants' final fill achieved the target fill volume within +/-10%.\nCONCLUSIONS: Brief training enabled accurate donor-bag filling using a simple ruler-marking technique. These findings support ruler-guided collection, and the need for ongoing research on field collection techniques, while highlighting the need to revise current assumptions regarding donor-bag weight.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231229/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-24T03:20:44.249977+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "sim"
+      ],
+      "priority": false
+    },
     {
       "id": "43227003",
       "title": "'They don't grow on trees…' - What teachers seek when involving patients in HPE.",
