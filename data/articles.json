@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-24T03:20:44.250057+00:00",
+  "generated_at": "2026-12-25T03:10:45.757955+00:00",
   "articles": [
+    {
+      "id": "43238342",
+      "title": "Underwater Rendering: A Software Review Study.",
+      "journal": "Journal of imaging",
+      "year": "2026",
+      "doi": "10.3390/jimaging12120660",
+      "abstract": "There is increasing demand for underwater operations, driven by industrial, commercial, and military applications; however, these tasks remain expensive to execute due to the challenges posed by uncontrolled environmental factors such as waves, turbidity, attenuation, and lighting. To facilitate the development of cost-effective solutions, particularly within perception and autonomous robotics, the use of virtual, rendered environments can be advantageous. This paper reviews available rendering software covering four categories: academic renderers, artistic modeling tools, game engines, and full-stack robotics simulators, focusing on their application to underwater scenes. Key physical domain effects such as water column optical properties, surface wave effects, and seafloor reflectivity are recalled. Rendering strategies, including ray-tracing, volumetric shaders, and post-processing filters, are described in relation to their accuracy and computational efficiency. The qualitative comparison identifies differences in the scattering models, spectral outputs, sensor modalities, and robotics integration supported by the reviewed tools. These differences inform tool selection for underwater perception and simulation. The rendering fidelity and frame rate achievable in interactive applications depend on the scene, sensor model, rendering settings, and hardware.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238342/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-25T03:10:45.757628+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "military",
+        "qual",
+        "sim"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43235452",
+      "title": "Phenomenology as a practice of attention: four transformative movements in family medicine and medical education.",
+      "journal": "Philosophy, ethics, and humanities in medicine : PEHM",
+      "year": "2026",
+      "doi": "10.1186/s13010-026-00251-0",
+      "abstract": "BACKGROUND: Phenomenology is a philosophical tradition, a family of qualitative research approaches, and, increasingly, a way of orienting clinical practice. In medicine it is often introduced as a way to understand patients' lived experience. This Comment focuses on its philosophical and clinical roles. If phenomenology is taught merely as another interpretive or communication tool, however, it can lose its power to make clinicians and learners question their everyday habits.\nMAIN BODY: I argue that phenomenology is better understood in practice as a disciplined form of attention that can change how clinicians and educators meet patients and learners. Drawing on family medicine and medical education, I describe four interrelated movements: interrupting habitual judgment; restoring the lifeworld and lived body to clinical attention; refiguring symptoms and behaviors that have become morally or diagnostically fixed; and turning attention back toward the clinician's own assumptions, interests, and power. Brief composite vignettes show how loss of mobility can contract a person's world, how persistent symptoms can be approached without imposing a hidden meaning, and why a learner asking for the 'right words' in the face of existential suffering may need education that sustains inquiry rather than supplies a script. I also outline practical ways to cultivate this form of attention in medical education.\nCONCLUSION: Phenomenology should complement, not replace, biomedical reasoning. Its practical value lies less in providing a new technique than in slowing premature closure, widening what counts as clinically relevant, and helping practitioners notice what their usual categories overlook and revise their judgments accordingly.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235452/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-25T03:10:45.757611+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43235303",
+      "title": "How family medicine physicians and trainees in israel perceive generative artificial intelligence: a qualitative study of challenges and support needs for its use in work and training.",
+      "journal": "BMC primary care",
+      "year": "2026",
+      "doi": "10.1186/s12875-026-03572-3",
+      "abstract": "BACKGROUND: Generative artificial intelligence (GenAI) tools are increasingly being used in clinical practice, yet little is known about how family medicine physicians and trainees explain how these tools work, the challenges they experience, and the support they consider necessary for responsible use. This study qualitatively examined participants' written descriptions of GenAI across the family medicine training continuum.\nMETHODS: A qualitative descriptive study was conducted among 87 participants across the family medicine training continuum in Israel, including medical students in family medicine rotations (n = 28), interns (n = 13), residents (n = 16), and specialists or senior physicians (n = 30). Data were collected through three open-ended prompts embedded in an online Hebrew-language questionnaire. The prompts addressed how GenAI produces responses, challenges associated with its use, and support needed for effective and responsible use. Written responses were analyzed thematically using ATLAS.ti. The analysis remained close to explicitly stated content because the brief written responses did not permit probing or follow-up. Coding was non-exclusive, and all 87 participants provided a usable response to each prompt.\nRESULTS: Information-aggregation descriptions were identified in 58 participants' responses (66.7%), and 44 participants (50.6%) likened GenAI to a search engine. Only 10 participants (11.5%) explicitly mentioned probabilistic text generation. Output trustworthiness was the most frequently coded concern: 39 participants (44.8%) mentioned accuracy or reliability, and 20 (23.0%) mentioned hallucinations or fabricated information. Regarding support needs, GenAI literacy and source verification were each mentioned by 18 participants (20.7%), followed by formal training (n = 10, 11.5%) and access to medical-specific GenAI tools (n = 9, 10.3%). Because coding was non-exclusive, the counts overlap and should be interpreted descriptively.\nCONCLUSIONS: These findings point to a possible need for targeted GenAI literacy education within family medicine training programs, for clinical governance frameworks, and for GenAI tools that meet the evidentiary standards of medical practice. Because the material consists of brief written answers, these are implications generated by an exploratory sample rather than established requirements.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235303/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-25T03:10:45.757590+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
+    {
+      "id": "43235179",
+      "title": "Integrating autopsy-based digital case resources into undergraduate pathology teaching: a two-cohort controlled study in cardiovascular pathology.",
+      "journal": "BMC medical education",
+      "year": "2026",
+      "doi": "10.1186/s12909-026-10549-4",
+      "abstract": "BACKGROUND: Pathology teaching often remains fragmented, with limited support for clinicopathological reasoning and integrated understanding of disease. We developed a teaching model based on autopsy-derived digital case resources and examined its association with stage assessment performance and intervention-group learning perceptions across two independent cohorts of undergraduate clinical medicine students in a cardiovascular pathology.\nMETHODS: This two-cohort controlled educational study was conducted in the undergraduate cardiovascular pathology module. Cohort 1 included 87 students in the intervention group and 87 in the control group; cohort 2 included 134 students in each group. The intervention used a four-step model consisting of case introduction, lesion observation and analysis, clinicopathological correlation, and summary and reflection, supported by autopsy-based digital case resources before, during, and after class. The control groups received conventional lecture-based teaching supported by static pathological images and routine slide observation. Outcomes included stage assessment scores for both groups, an anonymous post-course questionnaire completed by intervention-group students across eight learning domains, and a keyword-based thematic analysis of their learning experience.\nRESULTS: In cohort 1, the mean stage assessment score was higher in the intervention group than in the control group (85.40 ± 15.61 vs. 78.05 ± 22.82, P = 0.014, Cohen's d = 0.38). The same between-group pattern was observed in cohort 2 (86.64 ± 15.07 vs. 79.48 ± 22.62, P = 0.003, Cohen's d = 0.37). In the pooled analysis, participation in the intervention group remained associated with higher scores (86.15 ± 15.26 vs. 78.91 ± 22.66, P < 0.001, Cohen's d = 0.37). The group-by-cohort interaction was not statistically significant (P = 0.960), providing no evidence that the between-group difference in stage assessment scores varied across cohorts. Among intervention-group respondents, the most consistently highly rated domains across both cohorts were clinicopathological correlation, diagnostic and differential reasoning, and understanding of disease processes. The thematic analysis showed differing emphases between cohorts: interest- and practice-oriented expressions were more frequent in cohort 1, whereas thinking-, integration-, and discussion-oriented expressions were more frequent in cohort 2.\nCONCLUSIONS: The overall autopsy-based digital case resource teaching model was associated with higher stage assessment scores across two cohorts. Intervention-group students reported positive perceptions of clinicopathological correlation, diagnostic and differential reasoning, and understanding of disease processes. The model may be a practical approach to support pathology-specific reasoning and more integrated learning, although causal effects cannot be established from this non-randomized study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235179/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-25T03:10:45.757545+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": false
+    },
     {
       "id": "43231229",
       "title": "Validation of a Ruler-Marking Method for Accurate Field Collection of Whole Blood.",
