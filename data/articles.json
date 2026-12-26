@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-25T03:10:45.757955+00:00",
+  "generated_at": "2026-12-26T03:04:50.613145+00:00",
   "articles": [
+    {
+      "id": "43241514",
+      "title": "Twelve tips for phenomenographic research in health professions education and clinical practice.",
+      "journal": "Medical teacher",
+      "year": "2026",
+      "doi": "10.1080/0142159X.2026.2781508",
+      "abstract": "Phenomenography is a qualitative research approach that describes the different ways people experience and understand a particular phenomenon. Its focus is the variation across a group, which might otherwise go unnoticed. With roots in higher education, phenomenography is especially suited to health professions education and clinical practice. By mapping variation in how learners and clinicians experience key aspects of learning and practice, it can inform curriculum design, highlight aspects that learners have yet to discern, and guide teaching, which may in turn support safer, more person-centred care. This Twelve Tips article covers key elements of the phenomenographic approach, from devising the research question, through recruitment and data generation, to analysing the data and presenting the outcome space. These tips are written for researchers new to phenomenography and can also serve as a short reference for those who already use it.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241514/",
+      "source": "PubMed abstract",
+      "updated": "2026-12-26T03:04:50.613068+00:00",
+      "quick": "中文摘要尚未產生。英文原始摘要請見下方；設定 OPENAI_API_KEY 後會逐批補上中文摘要。",
+      "deep": "【研究設計與方法學】\n目前尚未完成 AI 方法學評讀。閱讀全文時請確認：研究設計、抽樣策略、資料來源、資料分析步驟、研究者反身性與研究限制。",
+      "ai_status": "pending",
+      "tags": [
+        "qual"
+      ],
+      "priority": true
+    },
     {
       "id": "43238342",
       "title": "Underwater Rendering: A Software Review Study.",
